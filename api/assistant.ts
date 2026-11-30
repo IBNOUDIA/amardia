@@ -123,7 +123,10 @@ export async function POST(request: Request): Promise<Response> {
   if (!allow(ip)) return json(429, { error: 'rate_limited' });
 
   const ai = gemini();
-  if (!ai) return json(503, { error: 'unavailable' });
+  if (!ai) {
+    console.error('Assistant : GEMINI_API_KEY absente pour cet environnement (' + (process.env.VERCEL_ENV || 'local') + ').');
+    return json(503, { error: 'unavailable' });
+  }
 
   const history: Turn[] = Array.isArray(body.history)
     ? (body.history as Turn[])
