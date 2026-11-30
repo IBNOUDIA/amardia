@@ -2,8 +2,8 @@
 // parcours d'Amar Dia, uniquement à partir du contenu du site et du CV.
 // Fonction Vercel (POST /api/assistant). Clé requise : GEMINI_API_KEY.
 import { GoogleGenAI } from '@google/genai';
-import { content, links } from '../src/content';
-import { cvEn, cvFr } from './_cv.generated';
+import { content, links } from '../src/content.js';
+import { cvEn, cvFr } from './_cv.generated.js';
 
 const MODEL = 'gemini-3.8-flash';
 const MAX_QUESTION = 500; // caractères par question
