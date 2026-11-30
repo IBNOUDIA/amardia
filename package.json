@@ -4,13 +4,14 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/assistant-knowledge.mjs && astro build",
     "preview": "astro preview"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",
     "@fontsource-variable/jetbrains-mono": "^5.3.0",
     "@fontsource-variable/schibsted-grotesk": "^5.3.0",
+    "@google/genai": "^2.32.0",
     "astro": "^7.4.7"
   }
 }

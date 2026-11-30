@@ -144,6 +144,12 @@ h5 { font-size: 1.0625rem; font-weight: 700; margin-bottom: .2rem; }
 .phone { position: absolute; right: 0; bottom: 0; width: 26%; min-width: 118px; padding: 6px; border-radius: 22px; background: var(--ink); box-shadow: var(--shadow); }
 .phone img { width: 100%; border-radius: 17px; }
 .project-text > p:not(.tag):not(.tagline) { color: var(--muted); }
+.project-reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); }
+.project-reverse .browser-soft { margin-right: 0; margin-left: 8%; }
+.mini-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-top: 1.2rem; }
+.mini-facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: .15rem; padding: .8rem .9rem; background: var(--white); border: 1px solid var(--line); border-radius: 14px; }
+.mini-facts dd { font: 600 1.2rem/1.2 var(--display); color: var(--terra); white-space: nowrap; }
+.mini-facts dt { font-size: .8125rem; line-height: 1.35; color: var(--muted); }
 .ticks { margin-top: 1.1rem; display: grid; gap: .6rem; }
 .ticks li { position: relative; padding-left: 1.5rem; font-size: 1rem; color: var(--muted); }
 .ticks li::before { content: ''; position: absolute; left: 0; top: .5em; width: 10px; height: 10px; background: var(--ochre); transform: rotate(45deg); }
@@ -233,4 +239,11 @@ form .btn { justify-self: start; }
   html { scroll-behavior: auto; }
   .btn, .top nav a::after { transition: none; }
   .btn:hover { transform: none; }
+}
+
+/* Carte Coop-ACAFIS : les chiffres avant/après passent en colonne sur petit écran */
+@media (max-width: 760px) {
+  .mini-facts { grid-template-columns: 1fr; }
+  .project-reverse .devices { order: -1; }
+  .mini-facts > div { flex-direction: row-reverse; justify-content: space-between; align-items: baseline; }
 }

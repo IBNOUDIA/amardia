@@ -1,0 +1,187 @@
+---
+// Bulle de l'assistant IA (voir api/assistant.ts). Les textes viennent de
+// src/content.ts ; aucune donnée n'est conservée en dehors de l'onglet.
+import { content } from '../content';
+
+interface Props { lang: 'fr' | 'en' }
+const { lang } = Astro.props;
+const a = content[lang].assistant;
+---
+<div class="assistant" data-assistant data-lang={lang} data-errors={JSON.stringify(a.errors)} data-thinking={a.thinking}>
+  <button class="assistant-launch" type="button" aria-expanded="false" aria-controls="assistant-panel" title={a.open} aria-label={a.open}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.7 4.6L18 9.3l-4.3 1.7L12 15.6l-1.7-4.6L6 9.3l4.3-1.7L12 3zM18.5 14l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9.9-2.3z" /></svg>
+    <span>{a.button}</span>
+  </button>
+
+  <section id="assistant-panel" class="assistant-panel" role="dialog" aria-labelledby="assistant-title" hidden>
+    <header class="assistant-head">
+      <p id="assistant-title">{a.title}</p>
+      <button class="assistant-close" type="button" aria-label={a.close} title={a.close}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+    </header>
+    <div class="assistant-log" role="log" aria-live="polite">
+      <p class="msg msg-bot">{a.intro}</p>
+      <div class="assistant-suggestions">
+        {a.suggestions.map((s) => <button type="button" class="suggestion">{s}</button>)}
+      </div>
+    </div>
+    <form class="assistant-form">
+      <label class="sr-only" for="assistant-input">{a.placeholder}</label>
+      <input id="assistant-input" name="question" type="text" maxlength="500" autocomplete="off" placeholder={a.placeholder} required />
+      <button type="submit" aria-label={a.send} title={a.send}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5L4 12z" /></svg>
+      </button>
+    </form>
+    <p class="assistant-privacy">{a.privacy}</p>
+  </section>
+</div>
+
+<style>
+  .assistant { position: fixed; right: clamp(14px, 3vw, 28px); bottom: clamp(14px, 3vw, 28px); z-index: 60; font-family: var(--sans); }
+  .assistant-launch {
+    display: inline-flex; align-items: center; gap: .5rem; padding: .8rem 1.15rem; border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--forest); color: var(--on-forest); font: 600 .95rem/1 var(--sans); box-shadow: var(--shadow);
+    transition: transform .2s ease, background .2s ease;
+  }
+  .assistant-launch:hover { transform: translateY(-2px); background: #0d3431; }
+  .assistant-launch:focus-visible, .assistant button:focus-visible, .assistant input:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
+  .assistant-launch svg { width: 20px; height: 20px; fill: var(--ochre); }
+  .assistant-launch[aria-expanded='true'] { display: none; }
+
+  .assistant-panel {
+    width: min(380px, calc(100vw - 28px)); height: min(560px, calc(100vh - 40px)); display: flex; flex-direction: column;
+    background: var(--white); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); overflow: hidden;
+  }
+  .assistant-panel[hidden] { display: none; }
+  .assistant-head { display: flex; align-items: center; justify-content: space-between; padding: .9rem 1rem .9rem 1.2rem; background: var(--forest); color: var(--on-forest); }
+  .assistant-head p { font: 600 1.15rem/1.2 var(--display); }
+  .assistant-close { border: 0; background: transparent; cursor: pointer; padding: .35rem; border-radius: 10px; }
+  .assistant-close svg { width: 20px; height: 20px; stroke: var(--on-forest); stroke-width: 2; fill: none; stroke-linecap: round; }
+  .assistant-close:hover { background: rgba(255, 255, 255, .12); }
+
+  .assistant-log { flex: 1; overflow-y: auto; padding: 1rem; display: flex; flex-direction: column; gap: .65rem; background: var(--cream); }
+  .assistant-log :global(.msg) { max-width: 88%; padding: .7rem .9rem; border-radius: 16px; font-size: .95rem; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+  .assistant-log :global(.msg-bot) { align-self: flex-start; background: var(--white); border: 1px solid var(--line); color: var(--ink); border-bottom-left-radius: 6px; }
+  .assistant-log :global(.msg-user) { align-self: flex-end; background: var(--forest); color: var(--on-forest); border-bottom-right-radius: 6px; }
+  .assistant-log :global(.msg-wait) { color: var(--muted); font-style: italic; }
+  .assistant-log :global(.msg-error) { background: #fdecea; border-color: #f3c3bd; color: #8a2a1c; }
+  .assistant-log :global(.msg a) { color: var(--terra); text-decoration: underline; }
+  .assistant-suggestions { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; }
+  .suggestion {
+    border: 1px solid var(--line); background: var(--white); color: var(--forest); border-radius: 999px; padding: .45rem .8rem;
+    font: 500 .85rem/1.3 var(--sans); text-align: left; cursor: pointer;
+  }
+  .suggestion:hover { border-color: var(--forest); }
+
+  .assistant-form { display: flex; gap: .5rem; padding: .75rem; border-top: 1px solid var(--line); background: var(--white); }
+  .assistant-form input { flex: 1; min-width: 0; padding: .65rem .85rem; border: 1px solid var(--line); border-radius: 12px; font: 400 .95rem/1.3 var(--sans); color: var(--ink); background: var(--cream); }
+  .assistant-form button { border: 0; border-radius: 12px; padding: 0 .85rem; background: var(--forest); cursor: pointer; }
+  .assistant-form button svg { width: 18px; height: 18px; fill: var(--ochre); }
+  .assistant-form button:disabled { opacity: .5; cursor: wait; }
+  .assistant-privacy { padding: 0 .9rem .7rem; font-size: .72rem; line-height: 1.35; color: var(--muted); background: var(--white); }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  @media (max-width: 520px) {
+    .assistant { right: 12px; bottom: 12px; left: 12px; display: flex; justify-content: flex-end; }
+    .assistant-panel { width: 100%; height: min(78vh, 620px); }
+  }
+  @media (prefers-reduced-motion: reduce) { .assistant-launch { transition: none; } }
+</style>
+
+<script>
+  type Turn = { role: 'user' | 'assistant'; text: string };
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-assistant]')) {
+    const lang = root.dataset.lang === 'en' ? 'en' : 'fr';
+    const errors = JSON.parse(root.dataset.errors || '{}') as Record<string, string>;
+    const launch = root.querySelector<HTMLButtonElement>('.assistant-launch')!;
+    const panel = root.querySelector<HTMLElement>('.assistant-panel')!;
+    const close = root.querySelector<HTMLButtonElement>('.assistant-close')!;
+    const log = root.querySelector<HTMLElement>('.assistant-log')!;
+    const form = root.querySelector<HTMLFormElement>('.assistant-form')!;
+    const input = root.querySelector<HTMLInputElement>('#assistant-input')!;
+    const sendBtn = form.querySelector<HTMLButtonElement>('button')!;
+    const suggestions = root.querySelector<HTMLElement>('.assistant-suggestions');
+    const history: Turn[] = [];
+    let busy = false;
+
+    const setOpen = (open: boolean) => {
+      panel.hidden = !open;
+      launch.setAttribute('aria-expanded', String(open));
+      if (open) input.focus();
+      else launch.focus();
+    };
+    launch.addEventListener('click', () => setOpen(true));
+    close.addEventListener('click', () => setOpen(false));
+    root.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !panel.hidden) setOpen(false);
+    });
+
+    // Texte affiché tel quel ; seuls les liens http(s) et les courriels deviennent cliquables.
+    const render = (el: HTMLElement, text: string) => {
+      const pattern = /(https?:\/\/[^\s)]+[^\s).,;!?]|[\w.+-]+@[\w-]+\.[\w.-]+[a-z])/gi;
+      let last = 0;
+      for (const match of text.matchAll(pattern)) {
+        const i = match.index ?? 0;
+        if (i > last) el.append(text.slice(last, i));
+        const a = document.createElement('a');
+        const value = match[0];
+        a.href = value.includes('@') && !value.startsWith('http') ? `mailto:${value}` : value;
+        if (a.href.startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; }
+        a.textContent = value;
+        el.append(a);
+        last = i + value.length;
+      }
+      if (last < text.length) el.append(text.slice(last));
+    };
+
+    const add = (kind: 'user' | 'bot' | 'wait' | 'error', text: string) => {
+      const p = document.createElement('p');
+      p.className = `msg ${kind === 'user' ? 'msg-user' : 'msg-bot'}${kind === 'wait' ? ' msg-wait' : ''}${kind === 'error' ? ' msg-error' : ''}`;
+      render(p, text);
+      log.append(p);
+      log.scrollTop = log.scrollHeight;
+      return p;
+    };
+
+    const ask = async (question: string) => {
+      if (busy || !question.trim()) return;
+      busy = true;
+      sendBtn.disabled = true;
+      suggestions?.remove();
+      add('user', question);
+      const wait = add('wait', root.dataset.thinking || '…');
+      try {
+        const res = await fetch('/api/assistant', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ question, history: history.slice(-6), lang }),
+        });
+        const data = await res.json().catch(() => ({}));
+        wait.remove();
+        if (res.ok && data.answer) {
+          add('bot', data.answer);
+          history.push({ role: 'user', text: question }, { role: 'assistant', text: data.answer });
+        } else {
+          add('error', errors[data.error] || errors.generic);
+        }
+      } catch {
+        wait.remove();
+        add('error', errors.generic);
+      } finally {
+        busy = false;
+        sendBtn.disabled = false;
+        input.focus();
+      }
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const q = input.value.trim();
+      input.value = '';
+      ask(q);
+    });
+    root.querySelectorAll<HTMLButtonElement>('.suggestion').forEach((b) => b.addEventListener('click', () => ask(b.textContent || '')));
+  }
+</script>

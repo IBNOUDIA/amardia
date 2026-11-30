@@ -10,6 +10,7 @@ export const links = {
   acafis: 'https://www.acafis.ca',
   acafisCode: 'https://github.com/IBNOUDIA/AcafisCanada',
   netbelset: 'https://netbelset.ca',
+  coop: 'https://www.coop-acafis.com',
   formspree: 'https://formspree.io/f/mzdoqvlw',
 };
 
@@ -34,7 +35,7 @@ export const content = {
     },
     proof: [
       { value: '2', label: 'plateformes web en ligne' },
-      { value: '39', label: 'tables de données modélisées' },
+      { value: '43', label: 'tables de données modélisées' },
       { value: '2', label: 'assistants IA intégrés' },
       { value: '6 ans', label: 'à coordonner les opérations chez Groupe ALDO' },
     ],
@@ -49,12 +50,12 @@ export const content = {
         name: 'ACAFIS',
         tagline: "La plateforme d'une association au service des familles sénégalaises du Canada.",
         summary:
-          "J'ai cofondé cette association, puis j'ai conçu et développé sa plateforme bilingue : site public, espace membre, inscriptions aux activités, administration du bureau et assistant IA pour les jeunes.",
+          "J'ai cofondé cette association, puis j'ai conçu et développé sa plateforme bilingue : site public, espace membre, inscriptions aux activités, administration du bureau (membres, activités, planification, partenariats) et assistant IA pour les jeunes.",
         alt: "L'assistant Kocc Barma sur acafis.ca, avec ses thèmes et son message d'accueil",
         facts: [
-          ['15', 'tables PostgreSQL'],
-          ['18 600', 'lignes de TypeScript'],
-          ['143', 'commits'],
+          ['19', 'tables PostgreSQL'],
+          ['21 300', 'lignes de TypeScript'],
+          ['151', 'commits'],
           ['FR · EN', 'site bilingue'],
         ],
         decisions: [
@@ -79,13 +80,32 @@ export const content = {
         ],
         stack: ['Next.js 15', 'TypeScript', 'PostgreSQL', 'Prisma', 'Stripe', 'OpenAI', 'Zustand', 'Zod'],
       },
+      coop: {
+        name: 'Coop-ACAFIS',
+        status: 'Site en production',
+        tagline: "Remise à niveau et sécurisation d'un site WordPress en production.",
+        summary:
+          "Le site de la coopérative d'habitat (projet Cité-Jardin) était vulnérable et lent. Je l'ai mis à jour sans perte de données, accéléré, mis en conformité avec la Loi 25 et inscrit dans Google et Bing.",
+        alt: "Page d'accueil de coop-acafis.com",
+        facts: [
+          ['6.1 → 7.1', 'WordPress, avec PHP 8.0 → 8.2'],
+          ['3 s → 0,5 s', "temps d'affichage d'une page"],
+          ['22,8 → 4 Mo', "images de la page d'accueil"],
+        ],
+        highlights: [
+          'Pare-feu, en-têtes de sécurité, comptes et XML-RPC protégés, 10 extensions inutiles retirées',
+          'Pages Mentions légales et Politique de confidentialité conformes à la Loi 25',
+          'Référencement : titres, descriptions, Search Console et Bing ; courriels protégés par SPF, DKIM et DMARC',
+        ],
+        stack: ['WordPress', 'PHP 8.2', 'Elementor', 'cPanel', 'Wordfence', 'DNS', 'Search Console'],
+      },
     },
     skills: {
       label: 'Compétences',
       title: "Ce que j'utilise, et où je l'ai appris.",
       groups: [
-        { name: 'Utilisé sur mes projets en ligne', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'API REST', 'PostgreSQL', 'Supabase', 'Prisma', 'API OpenAI', 'API Gemini', 'Vercel', 'Git'] },
-        { name: 'Acquis en formation', items: ['Express', 'PHP', 'Python', 'MySQL', 'SQLite', 'MongoDB', 'Kotlin', 'Android Studio', 'WordPress'] },
+        { name: 'Utilisé sur mes projets en ligne', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'API REST', 'PostgreSQL', 'Supabase', 'Prisma', 'API OpenAI', 'API Gemini', 'Vercel', 'Git', 'WordPress'] },
+        { name: 'Acquis en formation', items: ['Express', 'PHP', 'Python', 'MySQL', 'SQLite', 'MongoDB', 'Kotlin', 'Android Studio'] },
         { name: 'Méthode', items: ['Analyse des besoins', 'Modélisation des données', 'Prototypage', 'Documentation', 'Lean Six Sigma'] },
       ],
     },
@@ -94,6 +114,7 @@ export const content = {
       title: 'Un développeur qui connaît le terrain.',
       intro: "Avant le code, j'ai coordonné des équipes et formé des collègues. Je sais ce qu'un outil doit faire pour les gens qui s'en servent chaque jour.",
       items: [
+        { when: 'Nov. 2026 – févr. 2027', what: 'Stagiaire développeur web', where: 'ACAFIS, Montréal', detail: "Modules Planification et Partenariats de l'espace administrateur d'acafis.ca. Remise à niveau, sécurisation et référencement du site de la Coop-ACAFIS." },
         { when: '2024 – 2026', what: 'AEC Analyste-programmeur', where: 'CDI Collège, Montréal', detail: 'Analyse, modélisation, développement web et mobile, bases de données et documentation.' },
         { when: 'Depuis 2026', what: 'Fondateur et développeur', where: 'Netbelset, Montréal', detail: 'Lancement d\'une entreprise immatriculée au Québec : boutique en ligne et services numériques, dont la création de sites web.' },
         { when: 'Depuis mai 2024', what: 'Instructeur de conduite', where: 'Tecnic Driving School, Montréal', detail: "Évaluer chaque élève, adapter l'enseignement et suivre sa progression." },
@@ -119,6 +140,27 @@ export const content = {
       error: "L'envoi a échoué. Écrivez-moi directement à diaamar757@gmail.com.",
       privacy: 'Vos coordonnées servent uniquement à vous répondre. Le formulaire est transmis par le service Formspree.',
     },
+    assistant: {
+      open: 'Questions sur mon profil ? Demandez à mon assistant IA',
+      button: 'Assistant IA',
+      title: "L'assistant d'Amar",
+      intro: "Bonjour ! Je réponds aux questions sur le parcours, les compétences et les projets d'Amar. Que voulez-vous savoir ?",
+      suggestions: [
+        'Quelle est son expérience avec React et PostgreSQL ?',
+        "Qu'a-t-il construit avec l'IA ?",
+        'Est-il disponible pour un poste ?',
+      ],
+      placeholder: 'Votre question…',
+      send: 'Envoyer',
+      close: 'Fermer',
+      thinking: 'Je réfléchis…',
+      privacy: "Réponses générées par Google Gemini à partir du CV d'Amar. Elles peuvent contenir des erreurs ; ne partagez pas d'informations personnelles.",
+      errors: {
+        rate_limited: 'Beaucoup de questions en peu de temps. Réessayez dans quelques minutes, ou écrivez directement à Amar.',
+        unavailable: "L'assistant est indisponible pour le moment. Écrivez directement à Amar depuis la section Contact.",
+        generic: "Je n'ai pas pu répondre. Réessayez, ou écrivez directement à Amar depuis la section Contact.",
+      },
+    },
     footer: 'Conçu et développé par Amar Dia',
   },
   en: {
@@ -141,7 +183,7 @@ export const content = {
     },
     proof: [
       { value: '2', label: 'web platforms online' },
-      { value: '39', label: 'data tables modeled' },
+      { value: '43', label: 'data tables modeled' },
       { value: '2', label: 'AI assistants integrated' },
       { value: '6 yrs', label: 'coordinating operations at ALDO Group' },
     ],
@@ -156,12 +198,12 @@ export const content = {
         name: 'ACAFIS',
         tagline: 'The platform of an association serving Senegalese families in Canada.',
         summary:
-          'I co-founded this association, then designed and built its bilingual platform: public site, member area, activity registration, board administration and an AI assistant for young people.',
+          'I co-founded this association, then designed and built its bilingual platform: public site, member area, activity registration, board administration (members, activities, planning, partnerships) and an AI assistant for young people.',
         alt: 'The Kocc Barma assistant on acafis.ca, with its topics and welcome message',
         facts: [
-          ['15', 'PostgreSQL tables'],
-          ['18,600', 'lines of TypeScript'],
-          ['143', 'commits'],
+          ['19', 'PostgreSQL tables'],
+          ['21,300', 'lines of TypeScript'],
+          ['151', 'commits'],
           ['FR · EN', 'bilingual site'],
         ],
         decisions: [
@@ -186,13 +228,32 @@ export const content = {
         ],
         stack: ['Next.js 15', 'TypeScript', 'PostgreSQL', 'Prisma', 'Stripe', 'OpenAI', 'Zustand', 'Zod'],
       },
+      coop: {
+        name: 'Coop-ACAFIS',
+        status: 'Live website',
+        tagline: 'Upgrading and securing a WordPress site in production.',
+        summary:
+          "The housing cooperative's website (Cité-Jardin project) was vulnerable and slow. I upgraded it without losing data, made it faster, brought it into line with Quebec's Law 25 and registered it with Google and Bing.",
+        alt: 'Home page of coop-acafis.com',
+        facts: [
+          ['6.1 → 7.1', 'WordPress, with PHP 8.0 → 8.2'],
+          ['3 s → 0.5 s', 'page load time'],
+          ['22.8 → 4 MB', 'home page images'],
+        ],
+        highlights: [
+          'Firewall, security headers, protected accounts and XML-RPC, 10 unused plugins removed',
+          'Legal notice and privacy policy pages that meet Law 25',
+          'Search visibility: titles, descriptions, Search Console and Bing; email protected by SPF, DKIM and DMARC',
+        ],
+        stack: ['WordPress', 'PHP 8.2', 'Elementor', 'cPanel', 'Wordfence', 'DNS', 'Search Console'],
+      },
     },
     skills: {
       label: 'Skills',
       title: 'What I use, and where I learned it.',
       groups: [
-        { name: 'Used on my live projects', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'REST APIs', 'PostgreSQL', 'Supabase', 'Prisma', 'OpenAI API', 'Gemini API', 'Vercel', 'Git'] },
-        { name: 'Learned in training', items: ['Express', 'PHP', 'Python', 'MySQL', 'SQLite', 'MongoDB', 'Kotlin', 'Android Studio', 'WordPress'] },
+        { name: 'Used on my live projects', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'REST APIs', 'PostgreSQL', 'Supabase', 'Prisma', 'OpenAI API', 'Gemini API', 'Vercel', 'Git', 'WordPress'] },
+        { name: 'Learned in training', items: ['Express', 'PHP', 'Python', 'MySQL', 'SQLite', 'MongoDB', 'Kotlin', 'Android Studio'] },
         { name: 'Method', items: ['Requirements analysis', 'Data modeling', 'Prototyping', 'Documentation', 'Lean Six Sigma'] },
       ],
     },
@@ -201,6 +262,7 @@ export const content = {
       title: 'A developer who knows the field.',
       intro: 'Before code, I coordinated teams and trained colleagues. I know what a tool has to do for the people who use it every day.',
       items: [
+        { when: 'Nov. 2026 – Feb. 2027', what: 'Web developer intern', where: 'ACAFIS, Montreal', detail: 'Planning and Partnerships modules in the acafis.ca admin area. Upgrading, securing and improving the search visibility of the Coop-ACAFIS website.' },
         { when: '2024 – 2026', what: 'AEC, Analyst-Programmer', where: 'CDI College, Montreal', detail: 'Analysis, modeling, web and mobile development, databases and documentation.' },
         { when: 'Since 2026', what: 'Founder and developer', where: 'Netbelset, Montreal', detail: 'Launching a Quebec-registered business: online store and digital services, including website creation.' },
         { when: 'Since May 2024', what: 'Driving instructor', where: 'Tecnic Driving School, Montreal', detail: 'Assessing each student, adapting the teaching and tracking progress.' },
@@ -225,6 +287,27 @@ export const content = {
       sent: 'Thank you, your message has been sent.',
       error: 'Sending failed. Please write to me at diaamar757@gmail.com.',
       privacy: 'Your details are used only to reply to you. The form is delivered by the Formspree service.',
+    },
+    assistant: {
+      open: 'Questions about my profile? Ask my AI assistant',
+      button: 'AI assistant',
+      title: "Amar's assistant",
+      intro: "Hello! I answer questions about Amar's background, skills and projects. What would you like to know?",
+      suggestions: [
+        'What is his experience with React and PostgreSQL?',
+        'What has he built with AI?',
+        'Is he available for a job?',
+      ],
+      placeholder: 'Your question…',
+      send: 'Send',
+      close: 'Close',
+      thinking: 'Thinking…',
+      privacy: "Answers generated by Google Gemini from Amar's resume. They may contain mistakes; please don't share personal information.",
+      errors: {
+        rate_limited: 'Many questions in a short time. Please try again in a few minutes, or write to Amar directly.',
+        unavailable: 'The assistant is unavailable right now. Please write to Amar from the Contact section.',
+        generic: "I couldn't answer. Please try again, or write to Amar from the Contact section.",
+      },
     },
     footer: 'Designed and built by Amar Dia',
   },
