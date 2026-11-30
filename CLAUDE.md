@@ -14,6 +14,9 @@ Répondre et écrire en français ; le site est bilingue (`/` en français, `/en
   Il ne répond qu'à partir du site et du CV ; garder les règles du prompt système (pas d'invention, pas de salaire,
   refus des sujets hors profil).
 - Formulaire de contact : Formspree.
+- Le projet est en `"type": "module"` : dans `api/`, les imports relatifs doivent finir par `.js`
+  (`'../src/content.js'`), sinon la fonction plante au chargement sur Vercel (« exited with code 1 »)
+  alors qu'elle marche en local avec `tsx`.
 
 ## Commandes
 
