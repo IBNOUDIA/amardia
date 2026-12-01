@@ -120,6 +120,14 @@ const a = content[lang].assistant;
 
     // Texte affiché tel quel ; seuls les liens http(s) et les courriels deviennent cliquables.
     const render = (el: HTMLElement, text: string) => {
+      // Le modèle peut renvoyer un peu de Markdown : [texte](lien) devient le lien seul,
+      // les marques de gras ou d'italique sont retirées.
+      const bare = (u: string) => u.replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/$/, '');
+      text = text
+        .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_m, label: string, url: string) => (bare(label) === bare(url) ? url : `${label} (${url})`))
+        .replace(/\*\*([^*]+)\*\*/g, '$1')
+        .replace(/(^|\s)\*(?=\S)([^*\n]+?)(?<=\S)\*(?=\s|[.,;:!?]|$)/g, '$1$2')
+        .replace(/^#{1,6}\s+/gm, '');
       const pattern = /(https?:\/\/[^\s)]+[^\s).,;!?]|[\w.+-]+@[\w-]+\.[\w.-]+[a-z])/gi;
       let last = 0;
       for (const match of text.matchAll(pattern)) {
