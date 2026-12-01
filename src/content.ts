@@ -158,6 +158,7 @@ export const content = {
       errors: {
         rate_limited: 'Beaucoup de questions en peu de temps. Réessayez dans quelques minutes, ou écrivez directement à Amar.',
         unavailable: "L'assistant est indisponible pour le moment. Écrivez directement à Amar depuis la section Contact.",
+        busy: "Le service d'IA de Google est très sollicité en ce moment. Réessayez dans une minute.",
         generic: "Je n'ai pas pu répondre. Réessayez, ou écrivez directement à Amar depuis la section Contact.",
       },
     },
@@ -306,6 +307,7 @@ export const content = {
       errors: {
         rate_limited: 'Many questions in a short time. Please try again in a few minutes, or write to Amar directly.',
         unavailable: 'The assistant is unavailable right now. Please write to Amar from the Contact section.',
+        busy: "Google's AI service is very busy right now. Please try again in a minute.",
         generic: "I couldn't answer. Please try again, or write to Amar from the Contact section.",
       },
     },

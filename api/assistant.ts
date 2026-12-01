@@ -140,18 +140,29 @@ export async function POST(request: Request): Promise<Response> {
     { role: 'user', parts: [{ text: question }] },
   ];
 
-  try {
-    const response = await ai.models.generateContent({
-      model: MODEL,
-      contents,
-      config: { systemInstruction: SYSTEM, temperature: 0.3, maxOutputTokens: 600 },
-    });
-    const answer = (response.text || '').trim();
-    if (!answer) return json(502, { error: 'empty_answer' });
-    return json(200, { answer, lang });
-  } catch (error) {
-    console.error('Assistant Gemini error:', error);
-    return json(502, { error: 'upstream' });
+  // Gemini répond parfois 503 (« high demand ») ou 429 pendant les pics : on
+  // réessaie deux fois après une courte pause avant d'abandonner.
+  const RETRY_DELAYS_MS = [800, 2000];
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const response = await ai.models.generateContent({
+        model: MODEL,
+        contents,
+        config: { systemInstruction: SYSTEM, temperature: 0.3, maxOutputTokens: 600 },
+      });
+      const answer = (response.text || '').trim();
+      if (!answer) return json(502, { error: 'empty_answer' });
+      return json(200, { answer, lang });
+    } catch (error) {
+      const status = (error as { status?: number }).status;
+      const retryable = status === 503 || status === 429 || status === 500;
+      if (retryable && attempt < RETRY_DELAYS_MS.length) {
+        await new Promise((resolve) => setTimeout(resolve, RETRY_DELAYS_MS[attempt]));
+        continue;
+      }
+      console.error(`Assistant Gemini error (tentative ${attempt + 1}):`, error);
+      return json(502, { error: status === 503 || status === 429 ? 'busy' : 'upstream' });
+    }
   }
 }
 
