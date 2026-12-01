@@ -5,7 +5,10 @@ import { GoogleGenAI } from '@google/genai';
 import { content, links } from '../src/content.js';
 import { cvEn, cvFr } from './_cv.generated.js';
 
-const MODEL = 'gemini-3.8-flash';
+// Modèles essayés dans l'ordre : si le premier est surchargé (503/429) ou
+// absent (404), on passe au suivant. Les alias « -latest » suivent la
+// dernière version stable de Google.
+const MODELS = ['gemini-3.8-flash', 'gemini-flash-latest', 'gemini-flash-lite-latest'];
 const MAX_QUESTION = 500; // caractères par question
 const MAX_TURNS = 6; // échanges précédents envoyés au modèle
 const MAX_TURN_CHARS = 1500;
@@ -141,29 +144,28 @@ export async function POST(request: Request): Promise<Response> {
   ];
 
   // Gemini répond parfois 503 (« high demand ») ou 429 pendant les pics : on
-  // réessaie deux fois après une courte pause avant d'abandonner.
-  const RETRY_DELAYS_MS = [800, 2000];
-  for (let attempt = 0; ; attempt++) {
+  // passe au modèle suivant de la liste, avec une courte pause entre deux essais.
+  let lastStatus: number | undefined;
+  for (const [index, model] of MODELS.entries()) {
+    if (index > 0) await new Promise((resolve) => setTimeout(resolve, 600));
     try {
       const response = await ai.models.generateContent({
-        model: MODEL,
+        model,
         contents,
         config: { systemInstruction: SYSTEM, temperature: 0.3, maxOutputTokens: 600 },
       });
       const answer = (response.text || '').trim();
       if (!answer) return json(502, { error: 'empty_answer' });
+      if (index > 0) console.warn(`Assistant : réponse obtenue avec le modèle de secours ${model}.`);
       return json(200, { answer, lang });
     } catch (error) {
-      const status = (error as { status?: number }).status;
-      const retryable = status === 503 || status === 429 || status === 500;
-      if (retryable && attempt < RETRY_DELAYS_MS.length) {
-        await new Promise((resolve) => setTimeout(resolve, RETRY_DELAYS_MS[attempt]));
-        continue;
-      }
-      console.error(`Assistant Gemini error (tentative ${attempt + 1}):`, error);
-      return json(502, { error: status === 503 || status === 429 ? 'busy' : 'upstream' });
+      lastStatus = (error as { status?: number }).status;
+      const tryNext = lastStatus === 503 || lastStatus === 429 || lastStatus === 500 || lastStatus === 404;
+      console.error(`Assistant Gemini error (${model}, statut ${lastStatus ?? '?'}):`, (error as Error).message);
+      if (!tryNext) break;
     }
   }
+  return json(502, { error: lastStatus === 503 || lastStatus === 429 ? 'busy' : 'upstream' });
 }
 
 export function GET(): Response {
