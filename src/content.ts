@@ -122,7 +122,7 @@ export const content = {
         { when: 'Membre fondateur', what: 'Cofondateur', where: 'ACAFIS, Montréal', detail: "Création d'un organisme sans but lucratif, coordination des activités, développement de la plateforme et gestion du site de la Coop-ACAFIS." },
       ],
       extras: [
-        ['Certifications', 'MARPPP · Lean Six Sigma White Belt (2023)'],
+        ['Certifications', 'MARPPP (Méthode Active de Recherche Participative en Planification de Projet Pédagogique) · Lean Six Sigma White Belt (2023)'],
         ['Langues', 'Français courant · Anglais fonctionnel'],
       ],
     },
@@ -271,7 +271,7 @@ export const content = {
         { when: 'Founding member', what: 'Co-founder', where: 'ACAFIS, Montreal', detail: 'Creating a non-profit, coordinating activities, building the platform and managing the Coop-ACAFIS website.' },
       ],
       extras: [
-        ['Certifications', 'MARPPP · Lean Six Sigma White Belt (2023)'],
+        ['Certifications', 'MARPPP (active participatory research method for educational project planning) · Lean Six Sigma White Belt (2023)'],
         ['Languages', 'French: fluent · English: functional'],
       ],
     },
