@@ -148,12 +148,8 @@ export async function POST(request: Request): Promise<Response> {
   // passe au modèle suivant de la liste, avec une courte pause entre deux essais.
   const languageNote =
     lang === 'en'
-      ? '
-
-The visitor is on the ENGLISH page: answer in English, unless the question is clearly written in French.'
-      : '
-
-Le visiteur est sur la page en FRANÇAIS : réponds en français, sauf si la question est clairement en anglais.';
+      ? '\n\nThe visitor is on the ENGLISH page: answer in English, unless the question is clearly written in French.'
+      : '\n\nLe visiteur est sur la page en FRANÇAIS : réponds en français, sauf si la question est clairement en anglais.';
   let lastStatus: number | undefined;
   for (const [index, model] of MODELS.entries()) {
     if (index > 0) await new Promise((resolve) => setTimeout(resolve, 600));
