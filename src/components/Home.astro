@@ -1,10 +1,12 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import Assistant from './Assistant.astro';
 import { content, links } from '../content';
 import acafisShot from '../assets/acafis-mentor.webp';
 import netbelsetShot from '../assets/netbelset.webp';
 import netbelsetPhone from '../assets/netbelset-phone.webp';
+import coopShot from '../assets/coop-acafis.webp';
 import portrait from '../assets/amar-cut.webp';
 
 interface Props { lang: 'fr' | 'en' }
@@ -135,6 +137,27 @@ const skillIcons = [
             <div class="links"><a class="btn" href={links.netbelset} target="_blank" rel="noopener">{p.visit}</a></div>
           </div>
         </article>
+
+        <article class="project project-reverse" data-reveal>
+          <div class="project-text">
+            <p class="tag">{p.coop.status}</p>
+            <h3>{p.coop.name}</h3>
+            <p class="tagline">{p.coop.tagline}</p>
+            <p>{p.coop.summary}</p>
+            <dl class="mini-facts">
+              {p.coop.facts.map(([value, label]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+            </dl>
+            <ul class="ticks">{p.coop.highlights.map((h) => <li>{h}</li>)}</ul>
+            <ul class="chips" aria-label="Stack">{p.coop.stack.map((s) => <li>{s}</li>)}</ul>
+            <div class="links"><a class="btn" href={links.coop} target="_blank" rel="noopener">{p.visit}</a></div>
+          </div>
+          <div class="devices">
+            <div class="browser browser-soft">
+              <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>coop-acafis.com</em></div>
+              <Image src={coopShot} alt={p.coop.alt} widths={[640, 1200]} sizes="(max-width: 960px) 92vw, 600px" />
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -212,6 +235,8 @@ const skillIcons = [
       <span>{t.footer}</span>
     </div>
   </footer>
+
+  <Assistant lang={lang} />
 
   <script>
     // Sections fade in once. Without JavaScript or with reduced motion, everything stays visible.

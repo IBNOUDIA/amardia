@@ -24,7 +24,7 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 
 *React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend*
 
-- Conçu et développé le site public bilingue, l'espace membre, les inscriptions et l'administration du bureau : 15 tables PostgreSQL et environ 18 600 lignes de TypeScript.
+- Conçu et développé le site public bilingue, l'espace membre, les inscriptions et l'administration du bureau (membres, activités, planification, partenariats) : 19 tables PostgreSQL et environ 21 300 lignes de TypeScript.
 - Empêché la surréservation des activités grâce à des transactions PostgreSQL avec verrouillage et à une liste d'attente qui avance automatiquement.
 - Mis en place une connexion sans mot de passe par code à usage unique, avec codes hachés et limite de requêtes.
 - Intégré l'assistant IA Kocc Barma (Gemini) pour l'aide scolaire et l'orientation en français, en anglais et en wolof.
@@ -40,6 +40,12 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 - Intégré l'assistante Mbaya (OpenAI) : trilingue, voix, analyse de photos et de PDF, suivi de commande.
 
 ## Expérience professionnelle
+
+**Stagiaire développeur web, ACAFIS** | Montréal | Novembre 2026 à février 2027
+
+- Développé les modules Planification (calendrier, réunions, tâches du Bureau) et Partenariats (ententes, échéances, historique des échanges) de l'administration d'acafis.ca.
+- Remis à niveau et sécurisé le site WordPress de la Coop-ACAFIS : WordPress 6.1 à 7.1, PHP 8.0 à 8.2, pare-feu et en-têtes de sécurité, sans perte de données.
+- Réduit le temps d'affichage des pages de 3 s à 0,5 s, rédigé les pages légales conformes à la Loi 25 et inscrit le site dans Google Search Console et Bing.
 
 **Fondateur et développeur, Netbelset** | Montréal | 2026 à aujourd'hui
 

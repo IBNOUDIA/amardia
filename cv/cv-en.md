@@ -24,7 +24,7 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 
 *React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend*
 
-- Designed and built the bilingual public site, member area, activity registration and board administration: 15 PostgreSQL tables and about 18,600 lines of TypeScript.
+- Designed and built the bilingual public site, member area, activity registration and board administration (members, activities, planning, partnerships): 19 PostgreSQL tables and about 21,300 lines of TypeScript.
 - Prevented activity overbooking with locking PostgreSQL transactions and a waitlist that moves forward automatically.
 - Implemented passwordless sign-in with one-time codes, hashed code storage and rate limiting.
 - Integrated the Kocc Barma AI assistant (Gemini) for homework help and career guidance in French, English and Wolof.
@@ -40,6 +40,12 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 - Integrated the Mbaya assistant (OpenAI): trilingual, voice, photo and PDF analysis, order tracking.
 
 ## Work experience
+
+**Web Developer Intern, ACAFIS** | Montreal | November 2026 to February 2027
+
+- Built the Planning (calendar, meetings, board tasks) and Partnerships (agreements, renewal dates, history of exchanges) modules of the acafis.ca admin area.
+- Upgraded and secured the Coop-ACAFIS WordPress site: WordPress 6.1 to 7.1, PHP 8.0 to 8.2, firewall and security headers, with no data loss.
+- Cut page load time from 3 s to 0.5 s, wrote legal pages that meet Quebec's Law 25 and registered the site with Google Search Console and Bing.
 
 **Founder and Developer, Netbelset** | Montreal | 2026 to present
 
