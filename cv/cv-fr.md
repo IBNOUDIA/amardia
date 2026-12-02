@@ -2,7 +2,7 @@
 
 **Développeur full stack | React, TypeScript, Node.js, PostgreSQL**
 
-Montréal, QC · 514 770-7757 · diaamar757@gmail.com · [amardia.ca](https://amardia.ca) · [linkedin.com/in/amar-dia](https://linkedin.com/in/amar-dia) · [github.com/IBNOUDIA](https://github.com/IBNOUDIA)
+Montréal, QC · 514 770-7757 · diaamar757@gmail.com · [amardia.ca](https://amardia.ca) · [linkedin.com/in/amar-dia-dev](https://www.linkedin.com/in/amar-dia-dev) · [github.com/IBNOUDIA](https://github.com/IBNOUDIA)
 
 ## Profil
 

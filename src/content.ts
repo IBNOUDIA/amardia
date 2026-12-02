@@ -6,7 +6,7 @@ export const links = {
   phone: '514 770-7757',
   phoneHref: 'tel:+15147707757',
   github: 'https://github.com/IBNOUDIA',
-  linkedin: 'https://linkedin.com/in/amar-dia',
+  linkedin: 'https://www.linkedin.com/in/amar-dia-dev',
   acafis: 'https://www.acafis.ca',
   acafisCode: 'https://github.com/IBNOUDIA/AcafisCanada',
   netbelset: 'https://netbelset.ca',
