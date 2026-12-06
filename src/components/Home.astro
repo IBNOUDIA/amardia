@@ -8,16 +8,21 @@ import netbelsetShot from '../assets/netbelset.webp';
 import netbelsetPhone from '../assets/netbelset-phone.webp';
 import coopShot from '../assets/coop-acafis.webp';
 import portrait from '../assets/amar-cut.webp';
+import sahamaShot from '../assets/sahama.webp';
+import emaaShot from '../assets/emaa.webp';
 import {
   siReact, siNextdotjs, siTypescript, siJavascript, siTailwindcss, siNodedotjs, siPostgresql,
   siSupabase, siPrisma, siGooglegemini, siVercel, siGit, siWordpress, siExpress, siPhp,
-  siPython, siMysql, siSqlite, siMongodb, siKotlin, siAndroidstudio,
+  siPython, siMysql, siSqlite, siMongodb, siKotlin, siAndroidstudio, siVitest, siGithubactions,
 } from 'simple-icons';
 
 interface Props { lang: 'fr' | 'en' }
 const { lang } = Astro.props;
 const t = content[lang];
 const p = t.projects;
+const clientShots = { sahama: sahamaShot, emaa: emaaShot } as const;
+const clientLinks = { sahama: { site: links.sahama, code: links.sahamaCode }, emaa: { site: links.emaa, code: null } } as const;
+const proofs: Record<string, string> = t.skills.proofs;
 const year = new Date().getFullYear();
 
 // One simple line icon per ACAFIS decision, in the same order as the content.
@@ -26,6 +31,8 @@ const decisionIcons = [
   'M15 7a4 4 0 1 1-3.5 5.9L4 20.500 3.500 17l1.800-.300.300-1.800 1.800-.300L11 11.100A4 4 0 0 1 15 7Zm1.500 2.500h.010',
   'M4 5h16v11H9l-5 4V5Zm4 5h.010M12 10h.010M16 10h.010',
   'M12 3v18M16.500 7H10a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H7',
+  'M12 3 5 6v5c0 4.500 3 8.200 7 10 4-1.800 7-5.500 7-10V6l-7-3Zm-3 9 2 2 4-4',
+  'M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0Zm4.500 0 2.500 2.500 4.500-5',
 ];
 // Logos des compétences (simple-icons, CC0). Couleur de marque, sauf les marques
 // noires ou trop pâles sur fond crème, qui prennent l'encre du site ou une teinte plus foncée.
@@ -49,6 +56,8 @@ const skillLogos: Record<string, Logo | { stroke: string }> = {
   'Gemini API': brand(siGooglegemini),
   'Vercel': brand(siVercel, INK),
   'Git': brand(siGit),
+  'Vitest': brand(siVitest, '#3a9e1f'),
+  'GitHub Actions': brand(siGithubactions),
   'WordPress': brand(siWordpress),
   'Express': brand(siExpress, INK),
   'PHP': brand(siPhp),
@@ -82,7 +91,7 @@ const skillIcons = [
         <a href="#contact">{t.nav.contact}</a>
       </nav>
       <div class="top-actions">
-        <a class="lang" href={t.nav.switchHref} hreflang={lang === 'fr' ? 'en' : 'fr'} aria-label={t.nav.switchName}>{t.nav.switchLabel}</a>
+        <a class="lang" href={t.nav.switchHref} hreflang={lang === 'fr' ? 'en' : 'fr'} aria-label={`${t.nav.switchLabel} · ${t.nav.switchName}`}>{t.nav.switchLabel}</a>
         <a class="btn btn-small" href={t.cvUrl} target="_blank" rel="noopener">{t.nav.cv}</a>
       </div>
     </div>
@@ -140,7 +149,7 @@ const skillIcons = [
             </div>
             <div class="browser">
               <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>acafis.ca</em></div>
-              <Image src={acafisShot} alt={p.acafis.alt} widths={[640, 1060]} sizes="(max-width: 960px) 92vw, 620px" />
+              <Image src={acafisShot} alt={p.acafis.alt} widths={[480, 640, 1060]} sizes="(max-width: 960px) 92vw, 620px" />
             </div>
           </div>
           <dl class="facts">
@@ -162,7 +171,7 @@ const skillIcons = [
           <div class="devices">
             <div class="browser browser-soft">
               <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>netbelset.ca</em></div>
-              <Image src={netbelsetShot} alt={p.netbelset.alt} widths={[640, 1200]} sizes="(max-width: 960px) 92vw, 600px" />
+              <Image src={netbelsetShot} alt={p.netbelset.alt} widths={[480, 640, 1200]} sizes="(max-width: 960px) 92vw, 600px" />
             </div>
             <div class="phone">
               <Image src={netbelsetPhone} alt="" widths={[220, 400]} sizes="170px" />
@@ -195,10 +204,34 @@ const skillIcons = [
           <div class="devices">
             <div class="browser browser-soft">
               <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>coop-acafis.com</em></div>
-              <Image src={coopShot} alt={p.coop.alt} widths={[640, 1200]} sizes="(max-width: 960px) 92vw, 600px" />
+              <Image src={coopShot} alt={p.coop.alt} widths={[480, 640, 1200]} sizes="(max-width: 960px) 92vw, 600px" />
             </div>
           </div>
         </article>
+
+        <div class="clients-head" data-reveal>
+          <h3>{p.clients.title}</h3>
+          <p>{p.clients.intro}</p>
+        </div>
+        <div class="clients">
+          {p.clients.items.map((c) => (
+            <article class="client" data-reveal>
+              <div class="browser browser-soft">
+                <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>{c.domain}</em></div>
+                <Image src={clientShots[c.key]} alt={c.alt} widths={[480, 760]} sizes="(max-width: 960px) 92vw, 540px" />
+              </div>
+              <p class="tag">{c.where}</p>
+              <h4>{c.name}</h4>
+              <p class="tagline">{c.tagline}</p>
+              <ul class="ticks">{c.highlights.map((h) => <li>{h}</li>)}</ul>
+              <ul class="chips" aria-label="Stack">{c.stack.map((s) => <li>{s}</li>)}</ul>
+              <div class="links">
+                <a class="btn" href={clientLinks[c.key].site} target="_blank" rel="noopener">{p.visit}</a>
+                {clientLinks[c.key].code && <a class="btn btn-ghost" href={clientLinks[c.key].code} target="_blank" rel="noopener">{p.clients.code}</a>}
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
 
@@ -207,20 +240,24 @@ const skillIcons = [
         <div class="heading" data-reveal>
           <p class="label">{t.skills.label}</p>
           <h2>{t.skills.title}</h2>
+          <p class="skills-hint">{t.skills.hint}</p>
         </div>
         <div class="skills">
           {t.skills.groups.map((g, i) => (
             <div class="skill-card" data-reveal>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d={skillIcons[i]} /></svg>
               <h3>{g.name}</h3>
-              <ul class="chips tech-chips">{g.items.map((item) => {
+              <ul class="chips tech-chips">{g.items.map((item, j) => {
                 const logo = skillLogos[item];
+                const proof = proofs[item];
+                const proofId = `proof-${i}-${j}`;
                 return (
-                  <li>
+                  <li tabindex={proof ? 0 : undefined} aria-describedby={proof ? proofId : undefined}>
                     {logo && 'path' in logo && <svg class="tech-logo" viewBox="0 0 24 24" aria-hidden="true" style={`fill:${logo.color}`}><path d={logo.path} /></svg>}
                     {logo && 'stroke' in logo && <svg class="tech-logo tech-logo-line" viewBox="0 0 24 24" aria-hidden="true"><path d={logo.stroke} /></svg>}
                     {!logo && <span class="tech-dot" aria-hidden="true"></span>}
                     <span>{item}</span>
+                    {proof && <span class="skill-proof" role="tooltip" id={proofId}>{proof}</span>}
                   </li>
                 );
               })}</ul>

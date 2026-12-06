@@ -4,9 +4,11 @@
 
 Montréal, QC · 514 770-7757 · diaamar757@gmail.com · [amardia.ca](https://amardia.ca) · [linkedin.com/in/amar-dia-dev](https://www.linkedin.com/in/amar-dia-dev) · [github.com/IBNOUDIA](https://github.com/IBNOUDIA)
 
+**Disponible dès février 2027** · télétravail ou hybride à Montréal
+
 ## Profil
 
-Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège). J'ai conçu et mis en ligne deux plateformes en React, TypeScript et PostgreSQL : un site avec espace membre et une boutique en ligne. Six ans de coordination chez Groupe ALDO m'ont appris à travailler en équipe, à former des utilisateurs et à améliorer des processus.
+Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège). J'ai conçu et mis en ligne deux plateformes en React, TypeScript et PostgreSQL : un site avec espace membre et une boutique en ligne. J'ai aussi livré à distance des sites pour des clients en Guinée et au Sénégal. Six ans de coordination chez Groupe ALDO m'ont appris à travailler en équipe, à former des utilisateurs et à améliorer des processus.
 
 ## Compétences techniques
 
@@ -15,6 +17,7 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 - **Back-end :** Node.js, Express, API REST, fonctions serverless
 - **Bases de données :** PostgreSQL, Supabase, Prisma, MySQL, SQLite, MongoDB
 - **IA appliquée :** intégration de LLM avec les API OpenAI et Gemini
+- **Qualité :** tests automatisés avec Vitest, intégration continue avec GitHub Actions
 - **Outils :** Git, GitHub, Vercel, Zod, Resend, WordPress, SAP
 - **Méthode :** analyse des besoins, modélisation des données, prototypage, documentation
 
@@ -22,9 +25,10 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 
 **ACAFIS, plateforme d'association** | [acafis.ca](https://www.acafis.ca) | [code source](https://github.com/IBNOUDIA/AcafisCanada)
 
-*React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend*
+*React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend, Vitest, GitHub Actions*
 
-- Conçu et développé le site public bilingue, l'espace membre, les inscriptions et l'administration du bureau (membres, activités, planification, partenariats) : 19 tables PostgreSQL et environ 21 300 lignes de TypeScript.
+- Conçu et développé le site public bilingue, l'espace membre, les inscriptions et paiements des événements et l'administration du bureau (membres, activités, planification, partenariats) : 23 tables PostgreSQL et environ 27 400 lignes de TypeScript.
+- Sécurisé l'administration : un routeur unique vérifie la session et les droits de chaque profil (compte invité en lecture seule) et inscrit les modifications dans un journal d'activité ; 23 tests Vitest et intégration continue avec GitHub Actions.
 - Empêché la surréservation des activités grâce à des transactions PostgreSQL avec verrouillage et à une liste d'attente qui avance automatiquement.
 - Mis en place une connexion sans mot de passe par code à usage unique, avec codes hachés et limite de requêtes.
 - Intégré l'assistant IA Kocc Barma (Gemini) pour l'aide scolaire et l'orientation en français, en anglais et en wolof.
@@ -39,17 +43,22 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 - Créé un configurateur de vêtements sur mesure avec prise de mensurations guidée en cinq étapes.
 - Intégré l'assistante Mbaya (OpenAI) : trilingue, voix, analyse de photos et de PDF, suivi de commande.
 
+**Sites clients livrés à distance (Netbelset)**
+
+- **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend* : site bilingue avec espace client et assistant ; remis avec un dossier d'accès et une formation.
+- **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *Lovable, React, Supabase* : site d'une école privée avec inscriptions en ligne, e-learning et assistant IA, installable sur téléphone.
+
 ## Expérience professionnelle
 
 **Stagiaire développeur web, ACAFIS** | Montréal | Novembre 2026 à février 2027
 
-- Développé les modules Planification (calendrier, réunions, tâches du Bureau) et Partenariats (ententes, échéances, historique des échanges) de l'administration d'acafis.ca.
+- Développé les modules Planification (calendrier, réunions, tâches du Bureau) et Partenariats (ententes, échéances, historique des échanges) de l'administration d'acafis.ca, puis intégré les modules Paiements des événements et Rôles et droits, avec tests automatisés et intégration continue.
 - Remis à niveau et sécurisé le site WordPress de la Coop-ACAFIS : WordPress 6.1 à 7.1, PHP 8.0 à 8.2, pare-feu et en-têtes de sécurité, sans perte de données.
 - Réduit le temps d'affichage des pages de 3 s à 0,5 s, rédigé les pages légales conformes à la Loi 25 et inscrit le site dans Google Search Console et Bing.
 
 **Fondateur et développeur, Netbelset** | Montréal | 2026 à aujourd'hui
 
-- Lance une entreprise immatriculée au Québec : boutique en ligne et services numériques, dont la création de sites web.
+- Lance une entreprise immatriculée au Québec : boutique en ligne et services numériques, dont la création de sites web livrés à distance.
 - Assure l'analyse, le développement et la mise en ligne de la plateforme.
 
 **Instructeur de conduite, Tecnic Driving School** | Montréal | Mai 2024 à aujourd'hui

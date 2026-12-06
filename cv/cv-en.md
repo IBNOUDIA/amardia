@@ -4,9 +4,11 @@
 
 Montreal, QC · 514 770-7757 · diaamar757@gmail.com · [amardia.ca](https://amardia.ca) · [linkedin.com/in/amar-dia-dev](https://www.linkedin.com/in/amar-dia-dev) · [github.com/IBNOUDIA](https://github.com/IBNOUDIA)
 
+**Available from February 2027** · remote or hybrid in Montreal
+
 ## Profile
 
-Full stack developer with an Analyst-Programmer AEC from CDI College. I designed and launched two platforms with React, TypeScript and PostgreSQL: a site with a member area and an online store. Six years of coordination at ALDO Group taught me to work in teams, train users and improve processes.
+Full stack developer with an Analyst-Programmer AEC from CDI College. I designed and launched two platforms with React, TypeScript and PostgreSQL: a site with a member area and an online store. I have also delivered websites remotely for clients in Guinea and Senegal. Six years of coordination at ALDO Group taught me to work in teams, train users and improve processes.
 
 ## Technical skills
 
@@ -15,6 +17,7 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 - **Back end:** Node.js, Express, REST APIs, serverless functions
 - **Databases:** PostgreSQL, Supabase, Prisma, MySQL, SQLite, MongoDB
 - **Applied AI:** LLM integration with the OpenAI and Gemini APIs
+- **Quality:** automated tests with Vitest, continuous integration with GitHub Actions
 - **Tools:** Git, GitHub, Vercel, Zod, Resend, WordPress, SAP
 - **Method:** requirements analysis, data modeling, prototyping, documentation
 
@@ -22,9 +25,10 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 
 **ACAFIS, association platform** | [acafis.ca](https://www.acafis.ca) | [source code](https://github.com/IBNOUDIA/AcafisCanada)
 
-*React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend*
+*React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend, Vitest, GitHub Actions*
 
-- Designed and built the bilingual public site, member area, activity registration and board administration (members, activities, planning, partnerships): 19 PostgreSQL tables and about 21,300 lines of TypeScript.
+- Designed and built the bilingual public site, member area, event registration and payments, and board administration (members, activities, planning, partnerships): 23 PostgreSQL tables and about 27,400 lines of TypeScript.
+- Secured the admin area: a single router checks the session and each profile's permissions (read-only guest account) and records changes in an activity log; 23 Vitest tests and continuous integration with GitHub Actions.
 - Prevented activity overbooking with locking PostgreSQL transactions and a waitlist that moves forward automatically.
 - Implemented passwordless sign-in with one-time codes, hashed code storage and rate limiting.
 - Integrated the Kocc Barma AI assistant (Gemini) for homework help and career guidance in French, English and Wolof.
@@ -39,17 +43,22 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 - Created a made-to-measure clothing configurator with guided measurements in five steps.
 - Integrated the Mbaya assistant (OpenAI): trilingual, voice, photo and PDF analysis, order tracking.
 
+**Client websites delivered remotely (Netbelset)**
+
+- **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend*: bilingual website with a client area and an assistant; handed over with an access guide and training.
+- **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *Lovable, React, Supabase*: private school website with online enrollment, e-learning and an AI assistant, installable on phones.
+
 ## Work experience
 
 **Web Developer Intern, ACAFIS** | Montreal | November 2026 to February 2027
 
-- Built the Planning (calendar, meetings, board tasks) and Partnerships (agreements, renewal dates, history of exchanges) modules of the acafis.ca admin area.
+- Built the Planning (calendar, meetings, board tasks) and Partnerships (agreements, renewal dates, history of exchanges) modules of the acafis.ca admin area, then integrated the Event payments and Roles and permissions modules, with automated tests and continuous integration.
 - Upgraded and secured the Coop-ACAFIS WordPress site: WordPress 6.1 to 7.1, PHP 8.0 to 8.2, firewall and security headers, with no data loss.
 - Cut page load time from 3 s to 0.5 s, wrote legal pages that meet Quebec's Law 25 and registered the site with Google Search Console and Bing.
 
 **Founder and Developer, Netbelset** | Montreal | 2026 to present
 
-- Launching a Quebec-registered business: online store and digital services, including website creation.
+- Launching a Quebec-registered business: online store and digital services, including websites delivered remotely.
 - Handle the analysis, development and launch of the platform.
 
 **Driving Instructor, Tecnic Driving School** | Montreal | May 2024 to present

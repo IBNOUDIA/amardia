@@ -170,6 +170,29 @@ h5 { font-size: 1.0625rem; font-weight: 700; margin-bottom: .2rem; }
 .skill-card .tech-logo-line { fill: none; stroke: var(--terra); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .skill-card .tech-chips li:hover .tech-logo { transform: scale(1.12); }
 .tech-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--terra); }
+/* Preuve au survol (ou au toucher / clavier) : où la compétence a été utilisée. */
+.skills-hint { margin-top: .6rem; color: var(--muted); font-size: .95rem; }
+.skill-card .tech-chips li { position: relative; cursor: default; }
+.skill-card .tech-chips li:focus-visible { outline: 2px solid var(--terra); outline-offset: 2px; }
+.skill-proof { position: absolute; z-index: 5; left: 50%; bottom: calc(100% + 10px); width: max-content; max-width: 250px;
+  padding: .55rem .75rem; border-radius: 10px; background: var(--ink); color: var(--cream);
+  font: 500 .78rem/1.4 var(--sans); text-align: left; white-space: normal; pointer-events: none;
+  opacity: 0; visibility: hidden; transform: translate(-50%, 4px); transition: opacity .15s ease, transform .15s ease, visibility .15s; }
+.skill-proof::after { content: ''; position: absolute; left: 50%; top: 100%; margin-left: -6px; border: 6px solid transparent; border-top-color: var(--ink); }
+.skill-card .tech-chips li:hover .skill-proof, .skill-card .tech-chips li:focus .skill-proof { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.skill-card .tech-chips li:hover, .skill-card .tech-chips li:focus { z-index: 6; }
+.skills-section { overflow-x: clip; }
+
+/* Sites clients livrés à distance */
+.clients-head { margin-top: clamp(3.5rem, 7vw, 6rem); max-width: 46rem; }
+.clients-head h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.clients-head p { margin-top: .5rem; color: var(--muted); }
+.clients { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); margin-top: 2rem; }
+.client { display: flex; flex-direction: column; }
+.client .browser-soft { margin: 0 0 1.4rem; }
+.client h4 { margin: 0; font: 600 clamp(1.45rem, 2.4vw, 1.75rem)/1.2 var(--display); letter-spacing: -.005em; color: var(--ink); text-transform: none; }
+.client .tag { margin-bottom: .3rem; }
+.client .links { margin-top: auto; padding-top: 1.4rem; }
 
 /* Background */
 .path { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(2.5rem, 6vw, 5.5rem); }
@@ -251,6 +274,13 @@ form .btn { justify-self: start; }
 
 /* Carte Coop-ACAFIS : les chiffres avant/après passent en colonne sur petit écran */
 @media (max-width: 760px) {
+  .clients { grid-template-columns: minmax(0, 1fr); }
+  /* Preuve : ancrée à la carte, sur toute sa largeur, pour ne pas sortir de l'écran. */
+  .skill-card { position: relative; }
+  .skill-card .tech-chips li { position: static; }
+  .skill-proof { left: 1rem; right: 1rem; top: calc(100% - .75rem); bottom: auto; width: auto; max-width: none; transform: none; }
+  .skill-card .tech-chips li:hover .skill-proof, .skill-card .tech-chips li:focus .skill-proof { transform: none; }
+  .skill-proof::after { display: none; }
   .mini-facts { grid-template-columns: 1fr; }
   .project-reverse .devices { order: -1; }
   .mini-facts > div { flex-direction: row-reverse; justify-content: space-between; align-items: baseline; }
