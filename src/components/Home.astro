@@ -8,6 +8,11 @@ import netbelsetShot from '../assets/netbelset.webp';
 import netbelsetPhone from '../assets/netbelset-phone.webp';
 import coopShot from '../assets/coop-acafis.webp';
 import portrait from '../assets/amar-cut.webp';
+import {
+  siReact, siNextdotjs, siTypescript, siJavascript, siTailwindcss, siNodedotjs, siPostgresql,
+  siSupabase, siPrisma, siGooglegemini, siVercel, siGit, siWordpress, siExpress, siPhp,
+  siPython, siMysql, siSqlite, siMongodb, siKotlin, siAndroidstudio,
+} from 'simple-icons';
 
 interface Props { lang: 'fr' | 'en' }
 const { lang } = Astro.props;
@@ -22,6 +27,42 @@ const decisionIcons = [
   'M4 5h16v11H9l-5 4V5Zm4 5h.010M12 10h.010M16 10h.010',
   'M12 3v18M16.500 7H10a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H7',
 ];
+// Logos des compétences (simple-icons, CC0). Couleur de marque, sauf les marques
+// noires ou trop pâles sur fond crème, qui prennent l'encre du site ou une teinte plus foncée.
+type Logo = { path: string; color: string };
+const brand = (i: { path: string; hex: string }, color?: string): Logo => ({ path: i.path, color: color ?? `#${i.hex}` });
+const INK = 'var(--ink)';
+// Pictogrammes génériques (traits) pour ce qui n'a pas de logo de marque.
+const API_ICON = 'M8 7 3 12l5 5M16 7l5 5-5 5M13.5 5l-3 14';
+const AI_ICON = 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM18.500 15.500l.7 1.800 1.800.7-1.800.7-.7 1.800-.7-1.800-1.800-.7 1.800-.7.7-1.800Z';
+const skillLogos: Record<string, Logo | { stroke: string }> = {
+  'React': brand(siReact, '#149eca'),
+  'Next.js': brand(siNextdotjs, INK),
+  'TypeScript': brand(siTypescript),
+  'JavaScript': brand(siJavascript, '#e0b800'),
+  'Tailwind CSS': brand(siTailwindcss),
+  'Node.js': brand(siNodedotjs),
+  'PostgreSQL': brand(siPostgresql),
+  'Supabase': brand(siSupabase, '#2fb67a'),
+  'Prisma': brand(siPrisma),
+  'API Gemini': brand(siGooglegemini),
+  'Gemini API': brand(siGooglegemini),
+  'Vercel': brand(siVercel, INK),
+  'Git': brand(siGit),
+  'WordPress': brand(siWordpress),
+  'Express': brand(siExpress, INK),
+  'PHP': brand(siPhp),
+  'Python': brand(siPython),
+  'MySQL': brand(siMysql),
+  'SQLite': brand(siSqlite),
+  'MongoDB': brand(siMongodb),
+  'Kotlin': brand(siKotlin),
+  'Android Studio': brand(siAndroidstudio, '#2a9d5b'),
+  'API REST': { stroke: API_ICON },
+  'REST APIs': { stroke: API_ICON },
+  'API OpenAI': { stroke: AI_ICON },
+  'OpenAI API': { stroke: AI_ICON },
+};
 const skillIcons = [
   'M4 6h16v12H4V6Zm4 4 3 2-3 2m5 0h3',
   'M12 4a8 8 0 1 0 8 8M12 8v4l3 2M17 3v5h5',
@@ -172,7 +213,17 @@ const skillIcons = [
             <div class="skill-card" data-reveal>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d={skillIcons[i]} /></svg>
               <h3>{g.name}</h3>
-              <ul class="chips">{g.items.map((item) => <li>{item}</li>)}</ul>
+              <ul class="chips tech-chips">{g.items.map((item) => {
+                const logo = skillLogos[item];
+                return (
+                  <li>
+                    {logo && 'path' in logo && <svg class="tech-logo" viewBox="0 0 24 24" aria-hidden="true" style={`fill:${logo.color}`}><path d={logo.path} /></svg>}
+                    {logo && 'stroke' in logo && <svg class="tech-logo tech-logo-line" viewBox="0 0 24 24" aria-hidden="true"><path d={logo.stroke} /></svg>}
+                    {!logo && <span class="tech-dot" aria-hidden="true"></span>}
+                    <span>{item}</span>
+                  </li>
+                );
+              })}</ul>
             </div>
           ))}
         </div>

@@ -162,6 +162,14 @@ h5 { font-size: 1.0625rem; font-weight: 700; margin-bottom: .2rem; }
 .skill-card h3 { margin-top: .75rem; font-size: 1.3rem; letter-spacing: -.005em; }
 .skill-card .chips { margin-top: 1rem; }
 .skill-card .chips li { background: var(--cream); }
+.tech-chips { gap: .55rem; }
+.skill-card .tech-chips li { display: inline-flex; align-items: center; gap: .5rem; padding: .45rem .9rem .45rem .7rem;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease, background-color .18s ease; }
+.skill-card .tech-chips li:hover { transform: translateY(-2px); border-color: var(--terra); background: var(--white); box-shadow: 0 8px 18px -12px rgba(24, 48, 46, .45); }
+.skill-card .tech-logo { width: 20px; height: 20px; flex: none; stroke: none; transition: transform .18s ease; }
+.skill-card .tech-logo-line { fill: none; stroke: var(--terra); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.skill-card .tech-chips li:hover .tech-logo { transform: scale(1.12); }
+.tech-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--terra); }
 
 /* Background */
 .path { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(2.5rem, 6vw, 5.5rem); }
