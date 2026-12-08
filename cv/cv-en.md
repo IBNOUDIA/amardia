@@ -31,7 +31,7 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 - Secured the admin area: a single router checks the session and each profile's permissions (read-only guest account) and records changes in an activity log; 23 Vitest tests, 3 Playwright tests of the registration flow and continuous integration with GitHub Actions.
 - Prevented activity overbooking with locking PostgreSQL transactions and a waitlist that moves forward automatically.
 - Implemented passwordless sign-in with one-time codes, hashed code storage and rate limiting.
-- Integrated the Kocc Barma AI assistant (Gemini) for homework help and career guidance in French, English and Wolof.
+- Integrated two AI assistants (Gemini): Kocc Barma for homework help and career guidance in French, English and Wolof, and Kocc Barma Bureau for the admin area, which only receives totals from the tabs the account may open, with no personal information.
 - Kept the site on the free plans of Vercel and Supabase, with a daily scheduled job that stops the database from going to sleep.
 
 **Netbelset, Montreal-Dakar online commerce platform** | [netbelset.ca](https://netbelset.ca)

@@ -31,7 +31,7 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 - Sécurisé l'administration : un routeur unique vérifie la session et les droits de chaque profil (compte invité en lecture seule) et inscrit les modifications dans un journal d'activité ; 23 tests Vitest, 3 tests Playwright du parcours d'inscription et intégration continue avec GitHub Actions.
 - Empêché la surréservation des activités grâce à des transactions PostgreSQL avec verrouillage et à une liste d'attente qui avance automatiquement.
 - Mis en place une connexion sans mot de passe par code à usage unique, avec codes hachés et limite de requêtes.
-- Intégré l'assistant IA Kocc Barma (Gemini) pour l'aide scolaire et l'orientation en français, en anglais et en wolof.
+- Intégré deux assistants IA (Gemini) : Kocc Barma pour l'aide scolaire et l'orientation en français, en anglais et en wolof, et Kocc Barma Bureau pour l'administration, qui ne reçoit que des totaux des onglets permis au compte, sans renseignements personnels.
 - Maintenu le site sur les offres gratuites de Vercel et de Supabase, avec une tâche planifiée quotidienne contre la mise en veille de la base.
 
 **Netbelset, plateforme de commerce en ligne Montréal-Dakar** | [netbelset.ca](https://netbelset.ca)

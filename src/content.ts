@@ -39,7 +39,7 @@ export const content = {
     proof: [
       { value: '5', label: 'sites et plateformes en ligne' },
       { value: '47', label: 'tables de données modélisées' },
-      { value: '2', label: 'assistants IA intégrés' },
+      { value: '3', label: 'assistants IA intégrés' },
       { value: '6 ans', label: 'à coordonner les opérations chez Groupe ALDO' },
     ],
     projects: {
@@ -64,7 +64,7 @@ export const content = {
         decisions: [
           ['Inscriptions sans surréservation', "Le verrouillage de la ligne de l'activité dans une transaction PostgreSQL empêche deux personnes de prendre la dernière place. Quand une place se libère, la liste d'attente avance dans l'ordre."],
           ['Connexion sans mot de passe', 'Les membres reçoivent un code à usage unique par courriel. Le code est conservé sous forme hachée, et les routes sensibles ont une limite de requêtes.'],
-          ['Un assistant vraiment utile', "Kocc Barma, basé sur Gemini, aide aux devoirs, au code et à l'orientation, en français, en anglais et en wolof."],
+          ['Deux assistants IA utiles', "Kocc Barma, basé sur Gemini, aide les jeunes aux devoirs, au code et à l'orientation, en français, en anglais et en wolof. Kocc Barma Bureau aide l'administration : il ne reçoit que des totaux des onglets permis au compte, sans renseignements personnels, et chacun peut voir ce que l'IA reçoit."],
           ['Un budget maîtrisé', 'Le site tourne sur les offres gratuites de Vercel et de Supabase. Une tâche planifiée quotidienne évite la mise en veille de la base de données.'],
           ['Des droits vérifiés côté serveur', "Chaque action de l'administration passe par un routeur unique qui vérifie la session et le profil du membre du Bureau (Trésorerie, Secrétariat, invité en lecture seule…), puis inscrit les modifications au journal d'activité."],
           ['Testé à chaque modification', 'Des tests Vitest couvrent les calculs de paiement et les contrôles d\'accès, et Playwright rejoue l\'inscription au Réveillon dans un vrai navigateur. À chaque push, GitHub Actions vérifie les types, lance les tests et compile le site.'],
@@ -259,7 +259,7 @@ export const content = {
     proof: [
       { value: '5', label: 'sites and platforms online' },
       { value: '47', label: 'data tables modeled' },
-      { value: '2', label: 'AI assistants integrated' },
+      { value: '3', label: 'AI assistants integrated' },
       { value: '6 yrs', label: 'coordinating operations at ALDO Group' },
     ],
     projects: {
@@ -284,7 +284,7 @@ export const content = {
         decisions: [
           ['Registration without overbooking', 'Locking the activity row inside a PostgreSQL transaction stops two people from taking the last seat. When a seat opens up, the waitlist moves forward in order.'],
           ['Passwordless sign-in', 'Members receive a one-time code by email. The code is stored hashed, and sensitive routes are rate limited.'],
-          ['An assistant that truly helps', 'Kocc Barma, built on Gemini, helps with homework, coding and career choices in French, English and Wolof.'],
+          ['Two AI assistants that help', 'Kocc Barma, built on Gemini, helps young people with homework, coding and career choices in French, English and Wolof. Kocc Barma Bureau helps the board run the admin area: it only receives totals from the tabs the account may open, with no personal information, and anyone can see what the AI receives.'],
           ['A controlled budget', 'The site runs on the free plans of Vercel and Supabase. A daily scheduled job keeps the database from going to sleep.'],
           ['Permissions checked on the server', 'Every admin action goes through a single router that checks the session and the board member\'s profile (Treasury, Secretariat, read-only guest…), then records changes in an activity log.'],
           ['Tested on every change', 'Vitest tests cover the payment calculations and the access checks, and Playwright replays the New Year\'s Eve registration in a real browser. On every push, GitHub Actions checks the types, runs the tests and builds the site.'],
