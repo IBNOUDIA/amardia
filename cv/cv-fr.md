@@ -17,7 +17,7 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 - **Back-end :** Node.js, Express, API REST, fonctions serverless
 - **Bases de données :** PostgreSQL, Supabase, Prisma, MySQL, SQLite, MongoDB
 - **IA appliquée :** intégration de LLM avec les API OpenAI et Gemini
-- **Qualité :** tests automatisés avec Vitest, intégration continue avec GitHub Actions
+- **Qualité :** tests unitaires avec Vitest, tests de bout en bout avec Playwright, intégration continue avec GitHub Actions
 - **Outils :** Git, GitHub, Vercel, Zod, Resend, WordPress, SAP
 - **Méthode :** analyse des besoins, modélisation des données, prototypage, documentation
 
@@ -25,10 +25,10 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 
 **ACAFIS, plateforme d'association** | [acafis.ca](https://www.acafis.ca) | [code source](https://github.com/IBNOUDIA/AcafisCanada)
 
-*React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend, Vitest, GitHub Actions*
+*React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend, Vitest, Playwright, GitHub Actions*
 
 - Conçu et développé le site public bilingue, l'espace membre, les inscriptions et paiements des événements et l'administration du bureau (membres, activités, planification, partenariats) : 23 tables PostgreSQL et environ 27 400 lignes de TypeScript.
-- Sécurisé l'administration : un routeur unique vérifie la session et les droits de chaque profil (compte invité en lecture seule) et inscrit les modifications dans un journal d'activité ; 23 tests Vitest et intégration continue avec GitHub Actions.
+- Sécurisé l'administration : un routeur unique vérifie la session et les droits de chaque profil (compte invité en lecture seule) et inscrit les modifications dans un journal d'activité ; 23 tests Vitest, 3 tests Playwright du parcours d'inscription et intégration continue avec GitHub Actions.
 - Empêché la surréservation des activités grâce à des transactions PostgreSQL avec verrouillage et à une liste d'attente qui avance automatiquement.
 - Mis en place une connexion sans mot de passe par code à usage unique, avec codes hachés et limite de requêtes.
 - Intégré l'assistant IA Kocc Barma (Gemini) pour l'aide scolaire et l'orientation en français, en anglais et en wolof.

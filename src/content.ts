@@ -58,7 +58,7 @@ export const content = {
         facts: [
           ['23', 'tables PostgreSQL'],
           ['27 400', 'lignes de TypeScript'],
-          ['23', 'tests automatisés (Vitest)'],
+          ['26', 'tests automatisés (Vitest, Playwright)'],
           ['FR · EN', 'site bilingue'],
         ],
         decisions: [
@@ -67,9 +67,9 @@ export const content = {
           ['Un assistant vraiment utile', "Kocc Barma, basé sur Gemini, aide aux devoirs, au code et à l'orientation, en français, en anglais et en wolof."],
           ['Un budget maîtrisé', 'Le site tourne sur les offres gratuites de Vercel et de Supabase. Une tâche planifiée quotidienne évite la mise en veille de la base de données.'],
           ['Des droits vérifiés côté serveur', "Chaque action de l'administration passe par un routeur unique qui vérifie la session et le profil du membre du Bureau (Trésorerie, Secrétariat, invité en lecture seule…), puis inscrit les modifications au journal d'activité."],
-          ['Testé à chaque modification', 'Des tests Vitest couvrent les calculs de paiement et les contrôles d\'accès. À chaque push, GitHub Actions vérifie les types, lance les tests et compile le site.'],
+          ['Testé à chaque modification', 'Des tests Vitest couvrent les calculs de paiement et les contrôles d\'accès, et Playwright rejoue l\'inscription au Réveillon dans un vrai navigateur. À chaque push, GitHub Actions vérifie les types, lance les tests et compile le site.'],
         ],
-        stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Vercel Functions', 'Gemini', 'Resend', 'Vitest', 'GitHub Actions'],
+        stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Vercel Functions', 'Gemini', 'Resend', 'Vitest', 'Playwright', 'GitHub Actions'],
       },
       netbelset: {
         name: 'Netbelset',
@@ -145,7 +145,7 @@ export const content = {
       title: "Ce que j'utilise, et où je l'ai appris.",
       hint: 'Survolez ou touchez une compétence pour voir où je l\'ai utilisée.',
       groups: [
-        { name: 'Utilisé sur mes projets en ligne', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'API REST', 'PostgreSQL', 'Supabase', 'Prisma', 'API OpenAI', 'API Gemini', 'Vitest', 'GitHub Actions', 'Vercel', 'Git', 'WordPress'] },
+        { name: 'Utilisé sur mes projets en ligne', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'API REST', 'PostgreSQL', 'Supabase', 'Prisma', 'API OpenAI', 'API Gemini', 'Vitest', 'Playwright', 'GitHub Actions', 'Vercel', 'Git', 'WordPress'] },
         { name: 'Acquis en formation', items: ['Express', 'PHP', 'Python', 'MySQL', 'SQLite', 'MongoDB', 'Kotlin', 'Android Studio'] },
         { name: 'Méthode', items: ['Analyse des besoins', 'Modélisation des données', 'Prototypage', 'Documentation', 'Lean Six Sigma'] },
       ],
@@ -163,7 +163,8 @@ export const content = {
         'API OpenAI': 'Netbelset : assistante Mbaya (voix, photos, PDF, suivi de commande)',
         'API Gemini': "ACAFIS : Kocc Barma pour les jeunes et pour le Bureau ; l'assistant de ce portfolio",
         'Vitest': 'ACAFIS : 23 tests sur les paiements, les rôles et les contrôles d\'accès',
-        'GitHub Actions': 'ACAFIS : types, tests et compilation à chaque push',
+        'Playwright': 'ACAFIS : 3 tests de bout en bout du parcours d\'inscription au Réveillon, avec une API simulée',
+        'GitHub Actions': 'ACAFIS : types, tests Vitest et Playwright, compilation à chaque push',
         'Vercel': 'ACAFIS, Netbelset, Sahama Services et ce portfolio',
         'Git': 'Tous mes projets sur GitHub ; plus de 160 commits sur ACAFIS',
         'WordPress': 'Coop-ACAFIS : passage de WordPress 6.1 à 7.1 et sécurisation',
@@ -277,7 +278,7 @@ export const content = {
         facts: [
           ['23', 'PostgreSQL tables'],
           ['27,400', 'lines of TypeScript'],
-          ['23', 'automated tests (Vitest)'],
+          ['26', 'automated tests (Vitest, Playwright)'],
           ['FR · EN', 'bilingual site'],
         ],
         decisions: [
@@ -286,9 +287,9 @@ export const content = {
           ['An assistant that truly helps', 'Kocc Barma, built on Gemini, helps with homework, coding and career choices in French, English and Wolof.'],
           ['A controlled budget', 'The site runs on the free plans of Vercel and Supabase. A daily scheduled job keeps the database from going to sleep.'],
           ['Permissions checked on the server', 'Every admin action goes through a single router that checks the session and the board member\'s profile (Treasury, Secretariat, read-only guest…), then records changes in an activity log.'],
-          ['Tested on every change', 'Vitest tests cover the payment calculations and the access checks. On every push, GitHub Actions checks the types, runs the tests and builds the site.'],
+          ['Tested on every change', 'Vitest tests cover the payment calculations and the access checks, and Playwright replays the New Year\'s Eve registration in a real browser. On every push, GitHub Actions checks the types, runs the tests and builds the site.'],
         ],
-        stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Vercel Functions', 'Gemini', 'Resend', 'Vitest', 'GitHub Actions'],
+        stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Vercel Functions', 'Gemini', 'Resend', 'Vitest', 'Playwright', 'GitHub Actions'],
       },
       netbelset: {
         name: 'Netbelset',
@@ -364,7 +365,7 @@ export const content = {
       title: 'What I use, and where I learned it.',
       hint: 'Hover over or tap a skill to see where I used it.',
       groups: [
-        { name: 'Used on my live projects', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'REST APIs', 'PostgreSQL', 'Supabase', 'Prisma', 'OpenAI API', 'Gemini API', 'Vitest', 'GitHub Actions', 'Vercel', 'Git', 'WordPress'] },
+        { name: 'Used on my live projects', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'REST APIs', 'PostgreSQL', 'Supabase', 'Prisma', 'OpenAI API', 'Gemini API', 'Vitest', 'Playwright', 'GitHub Actions', 'Vercel', 'Git', 'WordPress'] },
         { name: 'Learned in training', items: ['Express', 'PHP', 'Python', 'MySQL', 'SQLite', 'MongoDB', 'Kotlin', 'Android Studio'] },
         { name: 'Method', items: ['Requirements analysis', 'Data modeling', 'Prototyping', 'Documentation', 'Lean Six Sigma'] },
       ],
@@ -382,7 +383,8 @@ export const content = {
         'OpenAI API': 'Netbelset: the Mbaya assistant (voice, photos, PDF, order tracking)',
         'Gemini API': "ACAFIS: Kocc Barma for young people and for the board; this portfolio's assistant",
         'Vitest': 'ACAFIS: 23 tests on payments, roles and access checks',
-        'GitHub Actions': 'ACAFIS: types, tests and build on every push',
+        'Playwright': 'ACAFIS: 3 end-to-end tests of the New Year\'s Eve registration flow, with a mocked API',
+        'GitHub Actions': 'ACAFIS: types, Vitest and Playwright tests, build on every push',
         'Vercel': 'ACAFIS, Netbelset, Sahama Services and this portfolio',
         'Git': 'All my projects on GitHub; 160+ commits on ACAFIS',
         'WordPress': 'Coop-ACAFIS: upgrade from WordPress 6.1 to 7.1 and hardening',

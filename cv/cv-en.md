@@ -17,7 +17,7 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 - **Back end:** Node.js, Express, REST APIs, serverless functions
 - **Databases:** PostgreSQL, Supabase, Prisma, MySQL, SQLite, MongoDB
 - **Applied AI:** LLM integration with the OpenAI and Gemini APIs
-- **Quality:** automated tests with Vitest, continuous integration with GitHub Actions
+- **Quality:** unit tests with Vitest, end-to-end tests with Playwright, continuous integration with GitHub Actions
 - **Tools:** Git, GitHub, Vercel, Zod, Resend, WordPress, SAP
 - **Method:** requirements analysis, data modeling, prototyping, documentation
 
@@ -25,10 +25,10 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 
 **ACAFIS, association platform** | [acafis.ca](https://www.acafis.ca) | [source code](https://github.com/IBNOUDIA/AcafisCanada)
 
-*React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend, Vitest, GitHub Actions*
+*React 19, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Vercel Functions, Gemini, Resend, Vitest, Playwright, GitHub Actions*
 
 - Designed and built the bilingual public site, member area, event registration and payments, and board administration (members, activities, planning, partnerships): 23 PostgreSQL tables and about 27,400 lines of TypeScript.
-- Secured the admin area: a single router checks the session and each profile's permissions (read-only guest account) and records changes in an activity log; 23 Vitest tests and continuous integration with GitHub Actions.
+- Secured the admin area: a single router checks the session and each profile's permissions (read-only guest account) and records changes in an activity log; 23 Vitest tests, 3 Playwright tests of the registration flow and continuous integration with GitHub Actions.
 - Prevented activity overbooking with locking PostgreSQL transactions and a waitlist that moves forward automatically.
 - Implemented passwordless sign-in with one-time codes, hashed code storage and rate limiting.
 - Integrated the Kocc Barma AI assistant (Gemini) for homework help and career guidance in French, English and Wolof.

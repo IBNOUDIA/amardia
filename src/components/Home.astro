@@ -41,6 +41,7 @@ const brand = (i: { path: string; hex: string }, color?: string): Logo => ({ pat
 const INK = 'var(--ink)';
 // Pictogrammes génériques (traits) pour ce qui n'a pas de logo de marque.
 const API_ICON = 'M8 7 3 12l5 5M16 7l5 5-5 5M13.5 5l-3 14';
+const E2E_ICON = 'M3 5h18v14H3V5Zm0 4h18M8.500 14l2.500 2.500 4.500-4.500';
 const AI_ICON = 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM18.500 15.500l.7 1.800 1.800.7-1.800.7-.7 1.800-.7-1.800-1.800-.7 1.800-.7.7-1.800Z';
 const skillLogos: Record<string, Logo | { stroke: string }> = {
   'React': brand(siReact, '#149eca'),
@@ -58,6 +59,7 @@ const skillLogos: Record<string, Logo | { stroke: string }> = {
   'Git': brand(siGit),
   'Vitest': brand(siVitest, '#3a9e1f'),
   'GitHub Actions': brand(siGithubactions),
+  'Playwright': { stroke: E2E_ICON },
   'WordPress': brand(siWordpress),
   'Express': brand(siExpress, INK),
   'PHP': brand(siPhp),
