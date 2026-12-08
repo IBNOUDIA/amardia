@@ -39,7 +39,7 @@ export const content = {
     proof: [
       { value: '5', label: 'sites et plateformes en ligne' },
       { value: '47', label: 'tables de données modélisées' },
-      { value: '3', label: 'assistants IA intégrés' },
+      { value: '4', label: 'assistants IA intégrés' },
       { value: '6 ans', label: 'à coordonner les opérations chez Groupe ALDO' },
     ],
     projects: {
@@ -90,7 +90,7 @@ export const content = {
         status: 'Site en production',
         tagline: "Remise à niveau et sécurisation d'un site WordPress en production.",
         summary:
-          "Le site de la coopérative d'habitat (projet Cité-Jardin) était vulnérable et lent. Je l'ai mis à jour sans perte de données, accéléré, mis en conformité avec la Loi 25 et inscrit dans Google et Bing.",
+          "Le site de la coopérative d'habitat (projet Cité-Jardin) était vulnérable et lent. Je l'ai mis à jour sans perte de données, accéléré, mis en conformité avec la Loi 25 et inscrit dans Google et Bing. J'y ai aussi créé Baobab, un agent IA qui guide les futurs acquéreurs.",
         alt: "Page d'accueil de coop-acafis.com",
         facts: [
           ['6.1 → 7.1', 'WordPress, avec PHP 8.0 → 8.2'],
@@ -101,8 +101,9 @@ export const content = {
           'Pare-feu, en-têtes de sécurité, comptes et XML-RPC protégés, 10 extensions inutiles retirées',
           'Pages Mentions légales et Politique de confidentialité conformes à la Loi 25',
           'Référencement : titres, descriptions, Search Console et Bing ; courriels protégés par SPF, DKIM et DMARC',
+          'Agent IA Baobab (Chatbase) : explique le projet Cité-Jardin aux futurs acquéreurs et les oriente vers les bonnes démarches',
         ],
-        stack: ['WordPress', 'PHP 8.2', 'Elementor', 'cPanel', 'Wordfence', 'DNS', 'Search Console'],
+        stack: ['WordPress', 'PHP 8.2', 'Elementor', 'cPanel', 'Wordfence', 'DNS', 'Search Console', 'Chatbase'],
       },
       clients: {
         title: 'Sites clients livrés à distance',
@@ -259,7 +260,7 @@ export const content = {
     proof: [
       { value: '5', label: 'sites and platforms online' },
       { value: '47', label: 'data tables modeled' },
-      { value: '3', label: 'AI assistants integrated' },
+      { value: '4', label: 'AI assistants integrated' },
       { value: '6 yrs', label: 'coordinating operations at ALDO Group' },
     ],
     projects: {
@@ -310,7 +311,7 @@ export const content = {
         status: 'Live website',
         tagline: 'Upgrading and securing a WordPress site in production.',
         summary:
-          "The housing cooperative's website (Cité-Jardin project) was vulnerable and slow. I upgraded it without losing data, made it faster, brought it into line with Quebec's Law 25 and registered it with Google and Bing.",
+          "The housing cooperative's website (Cité-Jardin project) was vulnerable and slow. I upgraded it without losing data, made it faster, brought it into line with Quebec's Law 25 and registered it with Google and Bing. I also created Baobab, an AI agent that guides future buyers.",
         alt: 'Home page of coop-acafis.com',
         facts: [
           ['6.1 → 7.1', 'WordPress, with PHP 8.0 → 8.2'],
@@ -321,8 +322,9 @@ export const content = {
           'Firewall, security headers, protected accounts and XML-RPC, 10 unused plugins removed',
           'Legal notice and privacy policy pages that meet Law 25',
           'Search visibility: titles, descriptions, Search Console and Bing; email protected by SPF, DKIM and DMARC',
+          'Baobab AI agent (Chatbase): explains the Cité-Jardin project to future buyers and points them to the right steps',
         ],
-        stack: ['WordPress', 'PHP 8.2', 'Elementor', 'cPanel', 'Wordfence', 'DNS', 'Search Console'],
+        stack: ['WordPress', 'PHP 8.2', 'Elementor', 'cPanel', 'Wordfence', 'DNS', 'Search Console', 'Chatbase'],
       },
       clients: {
         title: 'Client websites delivered remotely',

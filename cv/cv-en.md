@@ -55,6 +55,7 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 - Built the Planning (calendar, meetings, board tasks) and Partnerships (agreements, renewal dates, history of exchanges) modules of the acafis.ca admin area, then integrated the Event payments and Roles and permissions modules, with automated tests and continuous integration.
 - Upgraded and secured the Coop-ACAFIS WordPress site: WordPress 6.1 to 7.1, PHP 8.0 to 8.2, firewall and security headers, with no data loss.
 - Cut page load time from 3 s to 0.5 s, wrote legal pages that meet Quebec's Law 25 and registered the site with Google Search Console and Bing.
+- Created and configured the Baobab AI agent (Chatbase), which explains the Cité-Jardin project to future buyers and points them to the right steps.
 
 **Founder and Developer, Netbelset** | Montreal | 2026 to present
 

@@ -55,6 +55,7 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 - Développé les modules Planification (calendrier, réunions, tâches du Bureau) et Partenariats (ententes, échéances, historique des échanges) de l'administration d'acafis.ca, puis intégré les modules Paiements des événements et Rôles et droits, avec tests automatisés et intégration continue.
 - Remis à niveau et sécurisé le site WordPress de la Coop-ACAFIS : WordPress 6.1 à 7.1, PHP 8.0 à 8.2, pare-feu et en-têtes de sécurité, sans perte de données.
 - Réduit le temps d'affichage des pages de 3 s à 0,5 s, rédigé les pages légales conformes à la Loi 25 et inscrit le site dans Google Search Console et Bing.
+- Créé et configuré l'agent IA Baobab (Chatbase), qui explique le projet Cité-Jardin aux futurs acquéreurs et les oriente vers les bonnes démarches.
 
 **Fondateur et développeur, Netbelset** | Montréal | 2026 à aujourd'hui
 
