@@ -193,6 +193,11 @@ h5 { font-size: 1.0625rem; font-weight: 700; margin-bottom: .2rem; }
 .client h4 { margin: 0; font: 600 clamp(1.45rem, 2.4vw, 1.75rem)/1.2 var(--display); letter-spacing: -.005em; color: var(--ink); text-transform: none; }
 .client .tag { margin-bottom: .3rem; }
 .client .links { margin-top: auto; padding-top: 1.4rem; }
+.video-dialog { overflow: visible; padding: 1rem 1rem .9rem; border: 0; border-radius: 22px; background: var(--ink); color: var(--on-forest); box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .6); }
+.video-dialog::backdrop { background: rgba(18, 48, 46, .72); }
+.video-dialog iframe { display: block; width: min(325px, 80vw); height: min(578px, 75vh); border: 0; border-radius: 14px; background: #000; }
+.video-dialog p { max-width: min(325px, 80vw); margin: .75rem 0 0; font-size: .875rem; color: var(--on-forest-muted); }
+.video-close { position: absolute; top: -.9rem; right: -.9rem; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--ochre); color: #24211a; font: 600 1.5rem/1 var(--sans); cursor: pointer; }
 
 /* Background */
 .path { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(2.5rem, 6vw, 5.5rem); }
