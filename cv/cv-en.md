@@ -8,7 +8,7 @@ Montreal, QC · 514 770-7757 · diaamar757@gmail.com · [amardia.ca](https://ama
 
 ## Profile
 
-Full stack developer with an Analyst-Programmer AEC from CDI College. I designed and launched two platforms with React, TypeScript and PostgreSQL: a site with a member area and an online store. I have also delivered websites remotely for clients in Guinea and Senegal. Six years of coordination at ALDO Group taught me to work in teams, train users and improve processes.
+Full stack developer with a Programmer-Analyst AEC from CDI College. I designed and launched two platforms with React, TypeScript and PostgreSQL: a site with a member area and an online store. I have also delivered websites remotely for clients in Guinea and Senegal. Six years of coordination at ALDO Group taught me to work in teams, train users and improve processes.
 
 ## Technical skills
 
@@ -46,7 +46,7 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 **Client websites delivered remotely (Netbelset)**
 
 - **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend*: bilingual website with a client area and an assistant; handed over with an access guide and training.
-- **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Tailwind CSS, Supabase, Lovable*: private school website (online enrollment, e-learning, AI assistant, installable on phones). Security audit, full redesign around the new logo, admin area with announcement management and a presentation video; ongoing technical support for the school.
+- **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Vite, Tailwind CSS, Supabase*: private school website (online enrollment, e-learning, AI assistant, installable on phones). Security audit, full redesign around the new logo, admin area with announcement management and a presentation video; ongoing technical support for the school.
 
 ## Work experience
 
@@ -62,9 +62,10 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 - Launching a Quebec-registered business: online store and digital services, including websites delivered remotely.
 - Handle the analysis, development and launch of the platform.
 
-**Driving Instructor, Tecnic Driving School** | Montreal | May 2024 to present
+**Driving Instructor and Apprentice Instructor Mentor, Tecnic Driving School** | Montreal | May 2024 to present
 
 - Assess each student, adapt the teaching to their level and track progress.
+- Mentor apprentice instructors through their training.
 - Explain technical concepts simply to a diverse clientele.
 
 **Receiving and Shipping Coordinator, ALDO Group** | Montreal | June 2018 to December 2024
@@ -76,7 +77,7 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 
 ## Education and certifications
 
-- **AEC, Analyst-Programmer**, CDI College, Montreal, 2024 to 2026
+- **AEC, Programmer-Analyst**, CDI College, Montreal, 2024 to 2026
 - **Lean Six Sigma White Belt**, 2023
 - **MARPPP**, active participatory research method for educational project planning
 
