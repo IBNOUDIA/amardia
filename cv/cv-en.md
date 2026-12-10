@@ -46,7 +46,7 @@ Full stack developer with an Analyst-Programmer AEC from CDI College. I designed
 **Client websites delivered remotely (Netbelset)**
 
 - **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend*: bilingual website with a client area and an assistant; handed over with an access guide and training.
-- **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *Lovable, React, Supabase*: private school website with online enrollment, e-learning and an AI assistant, installable on phones.
+- **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Tailwind CSS, Supabase, Lovable*: private school website (online enrollment, e-learning, AI assistant, installable on phones). Security audit, full redesign around the new logo, admin area with announcement management and a presentation video; ongoing technical support for the school.
 
 ## Work experience
 
