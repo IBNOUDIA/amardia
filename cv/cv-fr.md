@@ -8,7 +8,7 @@ Montréal, QC · 514 770-7757 · diaamar757@gmail.com · [amardia.ca](https://am
 
 ## Profil
 
-Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège). J'ai conçu et mis en ligne deux plateformes en React, TypeScript et PostgreSQL : un site avec espace membre et une boutique en ligne. J'ai aussi livré à distance des sites pour des clients en Guinée et au Sénégal. Six ans de coordination chez Groupe ALDO m'ont appris à travailler en équipe, à former des utilisateurs et à améliorer des processus.
+Développeur full stack diplômé d'une AEC Programmeur-Analyste (CDI Collège). J'ai conçu et mis en ligne deux plateformes en React, TypeScript et PostgreSQL : un site avec espace membre et une boutique en ligne. J'ai aussi livré à distance des sites pour des clients en Guinée et au Sénégal. Six ans de coordination chez Groupe ALDO m'ont appris à travailler en équipe, à former des utilisateurs et à améliorer des processus.
 
 ## Compétences techniques
 
@@ -46,7 +46,7 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 **Sites clients livrés à distance (Netbelset)**
 
 - **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend* : site bilingue avec espace client et assistant ; remis avec un dossier d'accès et une formation.
-- **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Tailwind CSS, Supabase, Lovable* : site d'une école privée (inscriptions en ligne, e-learning, assistant IA, installable sur téléphone). Audit de sécurité, refonte complète aux couleurs du nouveau logo, espace administration avec gestion des annonces et vidéo de présentation ; support technique de l'école.
+- **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Vite, Tailwind CSS, Supabase* : site d'une école privée (inscriptions en ligne, e-learning, assistant IA, installable sur téléphone). Audit de sécurité, refonte complète aux couleurs du nouveau logo, espace administration avec gestion des annonces et vidéo de présentation ; support technique de l'école.
 
 ## Expérience professionnelle
 
@@ -62,9 +62,10 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 - Lance une entreprise immatriculée au Québec : boutique en ligne et services numériques, dont la création de sites web livrés à distance.
 - Assure l'analyse, le développement et la mise en ligne de la plateforme.
 
-**Instructeur de conduite, Tecnic Driving School** | Montréal | Mai 2024 à aujourd'hui
+**Moniteur de conduite et tuteur d'apprentis moniteurs, Tecnic Driving School** | Montréal | Mai 2024 à aujourd'hui
 
 - Évalue chaque élève, adapte l'enseignement à son niveau et suit sa progression.
+- Accompagne les apprentis moniteurs dans leur formation.
 - Explique des notions techniques simplement à une clientèle variée.
 
 **Coordonnateur, réception et expédition, Groupe ALDO** | Montréal | Juin 2018 à décembre 2024
@@ -76,7 +77,7 @@ Développeur full stack diplômé d'une AEC Analyste-programmeur (CDI Collège).
 
 ## Formation et certifications
 
-- **AEC Analyste-programmeur**, CDI Collège, Montréal, 2024 à 2026
+- **AEC Programmeur-Analyste**, CDI Collège, Montréal, 2024 à 2026
 - **Lean Six Sigma White Belt**, 2023
 - **MARPPP**, méthode active de recherche participative en planification de projet pédagogique
 
