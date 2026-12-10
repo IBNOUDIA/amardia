@@ -21,7 +21,7 @@ const { lang } = Astro.props;
 const t = content[lang];
 const p = t.projects;
 const clientShots = { sahama: sahamaShot, emaa: emaaShot } as const;
-const clientLinks = { sahama: { site: links.sahama, code: links.sahamaCode }, emaa: { site: links.emaa, code: null } } as const;
+const clientLinks = { sahama: { site: links.sahama, code: links.sahamaCode }, emaa: { site: links.emaa, code: null, video: links.emaaTikTok } } as const;
 const proofs: Record<string, string> = t.skills.proofs;
 const year = new Date().getFullYear();
 
@@ -230,7 +230,15 @@ const skillIcons = [
               <div class="links">
                 <a class="btn" href={clientLinks[c.key].site} target="_blank" rel="noopener">{p.visit}</a>
                 {clientLinks[c.key].code && <a class="btn btn-ghost" href={clientLinks[c.key].code} target="_blank" rel="noopener">{p.clients.code}</a>}
+                {'video' in clientLinks[c.key] && <button type="button" class="btn btn-ghost" data-video-open={`video-${c.key}`}>{p.clients.video}</button>}
               </div>
+              {'video' in clientLinks[c.key] && (
+                <dialog class="video-dialog" id={`video-${c.key}`} aria-label={p.clients.videoTitle}>
+                  <button type="button" class="video-close" data-video-close aria-label={p.clients.close}>×</button>
+                  <iframe title={p.clients.videoTitle} data-src={(clientLinks[c.key] as { video: string }).video} allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                  <p>{p.clients.videoTitle}</p>
+                </dialog>
+              )}
             </article>
           ))}
         </div>
@@ -329,6 +337,17 @@ const skillIcons = [
   <Assistant lang={lang} />
 
   <script>
+    // TikTok player loads only when a visitor opens it, and stops when the dialog closes.
+    document.querySelectorAll<HTMLButtonElement>('[data-video-open]').forEach((button) => {
+      const dialog = document.getElementById(button.dataset.videoOpen!) as HTMLDialogElement | null;
+      const frame = dialog?.querySelector('iframe');
+      if (!dialog || !frame) return;
+      button.addEventListener('click', () => { frame.src = frame.dataset.src!; dialog.showModal(); });
+      dialog.querySelector('[data-video-close]')?.addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+      dialog.addEventListener('close', () => { frame.removeAttribute('src'); button.focus(); });
+    });
+
     // Sections fade in once. Without JavaScript or with reduced motion, everything stays visible.
     const items = document.querySelectorAll<HTMLElement>('[data-reveal]');
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;

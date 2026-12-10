@@ -14,6 +14,7 @@ export const links = {
   sahama: 'https://sahama-services.com',
   sahamaCode: 'https://github.com/IBNOUDIA/geosahama',
   emaa: 'https://emaaschool.com',
+  emaaTikTok: 'https://www.tiktok.com/player/v1/7587512805973134604?music_info=1&description=1',
   formspree: 'https://formspree.io/f/mzdoqvlw',
 };
 
@@ -109,6 +110,9 @@ export const content = {
         title: 'Sites clients livrés à distance',
         intro: "Pour Netbelset, je crée aussi des sites pour des entreprises d'Afrique de l'Ouest : analyse du besoin à distance, mise en ligne, puis remise au client avec un dossier d'accès et une formation.",
         code: 'Code',
+        video: 'Voir la vidéo TikTok',
+        videoTitle: "Vidéo TikTok d'EmaaSchool, intégrée à l'accueil du site",
+        close: 'Fermer',
         items: [
           {
             key: 'sahama',
@@ -332,6 +336,9 @@ export const content = {
         title: 'Client websites delivered remotely',
         intro: 'Through Netbelset, I also build websites for businesses in West Africa: remote requirements analysis, launch, then handover to the client with an access guide and training.',
         code: 'Code',
+        video: 'Watch the TikTok video',
+        videoTitle: "EmaaSchool TikTok video, embedded on the site's home page",
+        close: 'Close',
         items: [
           {
             key: 'sahama',
