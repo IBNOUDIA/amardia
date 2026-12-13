@@ -19,7 +19,7 @@ const year = new Date().getFullYear();
 
 const site = 'https://amardia.ca';
 const url = new URL(caseUrl(lang, slug), site).href;
-const title = `${project.name} : ${project.tagline.replace(/\.$/, '')} | ${c.titleSuffix}`;
+const title = `${project.name}${lang === 'fr' ? ' :' : ':'} ${project.seoTitle ?? project.tagline.replace(/\.$/, '')} | ${c.titleSuffix}`;
 const description = `${project.tagline} ${project.role}`.slice(0, 300);
 const pageLd = {
   '@type': 'WebPage',

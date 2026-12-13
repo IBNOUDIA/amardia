@@ -133,6 +133,7 @@ export const content = {
             name: 'EmaaSchool',
             where: 'Dakar, Sénégal',
             tagline: "Site et application installable d'une école privée, de la crèche à l'élémentaire. J'en assure aussi le support technique.",
+            seoTitle: "Site et application d'une école à Dakar",
             alt: "Page d'accueil d'emaaschool.com",
             domain: 'emaaschool.com',
             highlights: [
@@ -376,6 +377,7 @@ export const content = {
             name: 'EmaaSchool',
             where: 'Dakar, Senegal',
             tagline: 'Website and installable app of a private school, from nursery to elementary. I also provide its technical support.',
+            seoTitle: 'Website and app for a school in Dakar',
             alt: 'Home page of emaaschool.com',
             domain: 'emaaschool.com',
             highlights: [
