@@ -78,7 +78,7 @@ export function getCases(lang: Lang): CaseStudy[] {
       facts: p.coop.facts as [string, string][], highlights: p.coop.highlights, stack: p.coop.stack,
     },
     {
-      slug: 'sahama-services', name: sahama.name, tag: sahama.where, tagline: sahama.tagline, summary: p.clients.intro,
+      slug: 'sahama-services', name: sahama.name, tag: sahama.where, tagline: sahama.tagline, seoTitle: sahama.seoTitle, summary: p.clients.intro,
       role: roles['sahama-services'][lang], image: sahamaShot, alt: sahama.alt, domain: sahama.domain, site: links.sahama, code: links.sahamaCode,
       highlights: sahama.highlights, stack: sahama.stack,
     },
