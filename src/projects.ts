@@ -18,6 +18,8 @@ export interface CaseStudy {
   name: string;
   tag: string;
   tagline: string;
+  /** Titre court pour l'onglet et Google, si le slogan est trop long. */
+  seoTitle?: string;
   summary: string;
   role: string;
   image: ImageMetadata;
@@ -81,7 +83,7 @@ export function getCases(lang: Lang): CaseStudy[] {
       highlights: sahama.highlights, stack: sahama.stack,
     },
     {
-      slug: 'emaaschool', name: emaa.name, tag: emaa.where, tagline: emaa.tagline, summary: p.clients.intro,
+      slug: 'emaaschool', name: emaa.name, tag: emaa.where, tagline: emaa.tagline, seoTitle: emaa.seoTitle, summary: p.clients.intro,
       role: roles.emaaschool[lang], image: emaaShot, alt: emaa.alt, domain: emaa.domain, site: links.emaa,
       highlights: emaa.highlights, stack: emaa.stack,
     },
