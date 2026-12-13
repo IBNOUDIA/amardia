@@ -78,12 +78,12 @@ export function getCases(lang: Lang): CaseStudy[] {
       facts: p.coop.facts as [string, string][], highlights: p.coop.highlights, stack: p.coop.stack,
     },
     {
-      slug: 'sahama-services', name: sahama.name, tag: sahama.where, tagline: sahama.tagline, seoTitle: sahama.seoTitle, summary: p.clients.intro,
+      slug: 'sahama-services', name: sahama.name, tag: sahama.where, tagline: sahama.tagline, seoTitle: sahama.seoTitle, summary: sahama.summary ?? p.clients.intro,
       role: roles['sahama-services'][lang], image: sahamaShot, alt: sahama.alt, domain: sahama.domain, site: links.sahama, code: links.sahamaCode,
       highlights: sahama.highlights, stack: sahama.stack,
     },
     {
-      slug: 'emaaschool', name: emaa.name, tag: emaa.where, tagline: emaa.tagline, seoTitle: emaa.seoTitle, summary: p.clients.intro,
+      slug: 'emaaschool', name: emaa.name, tag: emaa.where, tagline: emaa.tagline, seoTitle: emaa.seoTitle, summary: emaa.summary ?? p.clients.intro,
       role: roles.emaaschool[lang], image: emaaShot, alt: emaa.alt, domain: emaa.domain, site: links.emaa,
       highlights: emaa.highlights, stack: emaa.stack,
     },
