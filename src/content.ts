@@ -119,6 +119,7 @@ export const content = {
             name: 'Sahama Services',
             where: 'Conakry, Guinée',
             tagline: "Site bilingue d'une entreprise de géolocalisation, de sécurité et d'énergie.",
+            seoTitle: "Site bilingue d'une entreprise de géolocalisation",
             alt: "Page d'accueil de sahama-services.com",
             domain: 'sahama-services.com',
             highlights: [
@@ -363,6 +364,7 @@ export const content = {
             name: 'Sahama Services',
             where: 'Conakry, Guinea',
             tagline: 'Bilingual website of a GPS tracking, security and energy company.',
+            seoTitle: 'Bilingual website for a GPS tracking company',
             alt: 'Home page of sahama-services.com',
             domain: 'sahama-services.com',
             highlights: [
