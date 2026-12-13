@@ -1,4 +1,56 @@
+# amardia.ca : portfolio public d'Amar Dia, développeur full stack à Montréal.
+# Moteurs de recherche et moteurs IA bienvenus.
+
 User-agent: *
+Allow: /
+Disallow: /api/
+
+# Recherche IA (réponses citées avec un lien vers le site)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+
+# Connaissances générales des modèles (le portfolio est public : autorisé)
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://amardia.ca/sitemap.xml

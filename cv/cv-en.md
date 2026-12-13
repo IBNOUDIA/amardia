@@ -19,7 +19,7 @@ Full stack developer with a Programmer-Analyst AEC from CDI College. I designed 
 - **Applied AI:** LLM integration with the OpenAI and Gemini APIs
 - **Quality:** unit tests with Vitest, end-to-end tests with Playwright, continuous integration with GitHub Actions
 - **Tools:** Git, GitHub, Vercel, Zod, Resend, WordPress, SAP
-- **Method:** requirements analysis, data modeling, prototyping, documentation
+- **Method:** requirements analysis, data modeling, prototyping, documentation, Scrum
 
 ## Projects
 

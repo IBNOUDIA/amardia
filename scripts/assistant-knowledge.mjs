@@ -12,4 +12,17 @@ export const cvFr = ${JSON.stringify(fr)};
 export const cvEn = ${JSON.stringify(en)};
 `;
 writeFileSync(new URL('../api/_cv.generated.ts', import.meta.url), out);
-console.log('assistant-knowledge : api/_cv.generated.ts mis à jour');
+
+// Même texte pour les moteurs de recherche IA : public/llms-full.txt (voir public/llms.txt).
+const full = `# Amar Dia : profil complet / full profile
+
+> Texte du CV d'Amar Dia, développeur full stack à Montréal, en français puis en anglais. Source : https://amardia.ca
+
+${fr.trim()}
+
+---
+
+${en.trim()}
+`;
+writeFileSync(new URL('../public/llms-full.txt', import.meta.url), full);
+console.log('assistant-knowledge : api/_cv.generated.ts et public/llms-full.txt mis à jour');

@@ -155,7 +155,7 @@ export const content = {
       groups: [
         { name: 'Utilisé sur mes projets en ligne', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'API REST', 'PostgreSQL', 'Supabase', 'Prisma', 'API OpenAI', 'API Gemini', 'Vitest', 'Playwright', 'GitHub Actions', 'Vercel', 'Git', 'WordPress'] },
         { name: 'Acquis en formation', items: ['Express', 'PHP', 'Python', 'MySQL', 'SQLite', 'MongoDB', 'Kotlin', 'Android Studio'] },
-        { name: 'Méthode', items: ['Analyse des besoins', 'Modélisation des données', 'Prototypage', 'Documentation', 'Lean Six Sigma'] },
+        { name: 'Méthode', items: ['Analyse des besoins', 'Modélisation des données', 'Prototypage', 'Documentation', 'Scrum', 'Lean Six Sigma'] },
       ],
       proofs: {
         'React': 'ACAFIS (React 19), Sahama Services, EmaaSchool',
@@ -188,6 +188,7 @@ export const content = {
         'Modélisation des données': '47 tables modélisées : 23 pour ACAFIS et 24 pour Netbelset',
         'Prototypage': "Versions d'essai en local, avec des brouillons, avant chaque mise en ligne sur ACAFIS",
         'Documentation': "Dossier de remise de Sahama Services, guides et rapports pour le Bureau d'ACAFIS",
+        'Scrum': 'Formation (CDI Collège)',
         'Lean Six Sigma': 'White Belt (2023) ; amélioration des flux chez Groupe ALDO',
       },
     },
@@ -245,6 +246,21 @@ export const content = {
       },
     },
     footer: 'Conçu et développé par Amar Dia',
+    caseStudy: {
+      readMore: "Lire l'étude de cas",
+      back: 'Tous les projets',
+      kicker: 'Étude de cas',
+      context: 'Le projet',
+      role: 'Mon rôle',
+      numbers: 'En chiffres',
+      done: "Ce que j'ai réalisé",
+      stack: 'Technologies',
+      next: 'Projet suivant',
+      ctaTitle: 'Un projet semblable en tête ?',
+      ctaText: 'Écrivez-moi quelques lignes sur votre besoin. Je vous répondrai personnellement.',
+      ctaButton: 'Me contacter',
+      titleSuffix: 'Étude de cas | Amar Dia',
+    },
   },
   en: {
     meta: {
@@ -382,7 +398,7 @@ export const content = {
       groups: [
         { name: 'Used on my live projects', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'REST APIs', 'PostgreSQL', 'Supabase', 'Prisma', 'OpenAI API', 'Gemini API', 'Vitest', 'Playwright', 'GitHub Actions', 'Vercel', 'Git', 'WordPress'] },
         { name: 'Learned in training', items: ['Express', 'PHP', 'Python', 'MySQL', 'SQLite', 'MongoDB', 'Kotlin', 'Android Studio'] },
-        { name: 'Method', items: ['Requirements analysis', 'Data modeling', 'Prototyping', 'Documentation', 'Lean Six Sigma'] },
+        { name: 'Method', items: ['Requirements analysis', 'Data modeling', 'Prototyping', 'Documentation', 'Scrum', 'Lean Six Sigma'] },
       ],
       proofs: {
         'React': 'ACAFIS (React 19), Sahama Services, EmaaSchool',
@@ -415,6 +431,7 @@ export const content = {
         'Data modeling': '47 tables modeled: 23 for ACAFIS and 24 for Netbelset',
         'Prototyping': 'Local trial versions with drafts before each ACAFIS release',
         'Documentation': 'Sahama Services handover guide, guides and reports for the ACAFIS board',
+        'Scrum': 'Training (CDI College)',
         'Lean Six Sigma': 'White Belt (2023); flow improvements at ALDO Group',
       },
     },
@@ -472,5 +489,20 @@ export const content = {
       },
     },
     footer: 'Designed and built by Amar Dia',
+    caseStudy: {
+      readMore: 'Read the case study',
+      back: 'All projects',
+      kicker: 'Case study',
+      context: 'The project',
+      role: 'My role',
+      numbers: 'By the numbers',
+      done: 'What I built',
+      stack: 'Technologies',
+      next: 'Next project',
+      ctaTitle: 'Have a similar project in mind?',
+      ctaText: 'Send me a few lines about what you need. I will reply personally.',
+      ctaButton: 'Contact me',
+      titleSuffix: 'Case study | Amar Dia',
+    },
   },
 } as const;
