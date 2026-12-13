@@ -2,12 +2,74 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://amardia.ca/</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/"/>
   </url>
   <url>
     <loc>https://amardia.ca/en/</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/projets/acafis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/acafis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/acafis/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/en/projects/acafis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/acafis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/acafis/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/projets/netbelset/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/netbelset/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/netbelset/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/en/projects/netbelset/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/netbelset/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/netbelset/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/projets/coop-acafis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/coop-acafis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/coop-acafis/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/en/projects/coop-acafis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/coop-acafis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/coop-acafis/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/projets/sahama-services/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/sahama-services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/sahama-services/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/en/projects/sahama-services/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/sahama-services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/sahama-services/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/projets/emaaschool/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/emaaschool/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/emaaschool/"/>
+  </url>
+  <url>
+    <loc>https://amardia.ca/en/projects/emaaschool/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amardia.ca/projets/emaaschool/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amardia.ca/en/projects/emaaschool/"/>
   </url>
 </urlset>

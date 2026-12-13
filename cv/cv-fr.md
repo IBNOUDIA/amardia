@@ -19,7 +19,7 @@ Développeur full stack diplômé d'une AEC Programmeur-Analyste (CDI Collège).
 - **IA appliquée :** intégration de LLM avec les API OpenAI et Gemini
 - **Qualité :** tests unitaires avec Vitest, tests de bout en bout avec Playwright, intégration continue avec GitHub Actions
 - **Outils :** Git, GitHub, Vercel, Zod, Resend, WordPress, SAP
-- **Méthode :** analyse des besoins, modélisation des données, prototypage, documentation
+- **Méthode :** analyse des besoins, modélisation des données, prototypage, documentation, Scrum
 
 ## Projets
 

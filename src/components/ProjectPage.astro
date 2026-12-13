@@ -1,0 +1,166 @@
+---
+// Gabarit d'une étude de cas (une page par projet), en français ou en anglais.
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import { content } from '../content';
+import { getCases, caseUrl, type Lang, type Slug } from '../projects';
+
+interface Props { lang: Lang; slug: Slug }
+const { lang, slug } = Astro.props;
+const t = content[lang];
+const c = t.caseStudy;
+const cases = getCases(lang);
+const index = cases.findIndex((x) => x.slug === slug);
+const project = cases[index];
+const next = cases[(index + 1) % cases.length];
+const home = lang === 'fr' ? '/' : '/en/';
+const otherLang: Lang = lang === 'fr' ? 'en' : 'fr';
+const year = new Date().getFullYear();
+
+const site = 'https://amardia.ca';
+const url = new URL(caseUrl(lang, slug), site).href;
+const title = `${project.name} : ${project.tagline.replace(/\.$/, '')} | ${c.titleSuffix}`;
+const description = `${project.tagline} ${project.role}`.slice(0, 300);
+const pageLd = {
+  '@type': 'WebPage',
+  '@id': `${url}#page`,
+  url,
+  name: `${project.name} | ${c.kicker}`,
+  description,
+  inLanguage: lang === 'fr' ? 'fr-CA' : 'en-CA',
+  isPartOf: { '@id': `${site}/#site` },
+  author: { '@id': `${site}/#amar-dia` },
+  breadcrumb: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Amar Dia', item: new URL(home, site).href },
+      { '@type': 'ListItem', position: 2, name: project.name, item: url },
+    ],
+  },
+  mainEntity: {
+    '@type': 'CreativeWork',
+    name: project.name,
+    description: project.tagline,
+    url: project.site,
+    creator: { '@id': `${site}/#amar-dia` },
+    keywords: project.stack.join(', '),
+    ...(project.code ? { codeRepository: project.code } : {}),
+  },
+};
+---
+<Base
+  lang={lang}
+  title={title}
+  description={description}
+  alternates={{ fr: caseUrl('fr', slug), en: caseUrl('en', slug) }}
+  pageLd={pageLd}
+>
+  <a class="skip" href="#main">{lang === 'fr' ? 'Aller au contenu' : 'Skip to content'}</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href={home}><span aria-hidden="true">A</span>Amar Dia</a>
+      <nav aria-label={lang === 'fr' ? 'Navigation principale' : 'Main navigation'}>
+        <a href={`${home}#projets`}>{t.nav.projects}</a>
+        <a href={`${home}#competences`}>{t.nav.skills}</a>
+        <a href={`${home}#parcours`}>{t.nav.path}</a>
+        <a href={`${home}#contact`}>{t.nav.contact}</a>
+      </nav>
+      <div class="top-actions">
+        <a class="lang" href={caseUrl(otherLang, slug)} hreflang={otherLang} aria-label={`${t.nav.switchLabel} · ${t.nav.switchName}`}>{t.nav.switchLabel}</a>
+        <a class="btn btn-small" href={t.cvUrl} target="_blank" rel="noopener">{t.nav.cv}</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="wrap">
+        <a class="case-back" href={`${home}#projets`}>← {c.back}</a>
+        <p class="label">{c.kicker} · {project.tag}</p>
+        <h1>{project.name}</h1>
+        <p class="lead">{project.tagline}</p>
+        <div class="links">
+          <a class="btn" href={project.site} target="_blank" rel="noopener">{t.projects.visit}</a>
+          {project.code && <a class="btn btn-ghost" href={project.code} target="_blank" rel="noopener">{t.projects.code}</a>}
+        </div>
+        <div class="browser browser-soft case-shot">
+          <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>{project.domain}</em></div>
+          <Image src={project.image} alt={project.alt} widths={[480, 760, 1180]} sizes="(max-width: 1220px) 94vw, 1180px" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-body">
+      <div class="wrap case-grid">
+        <div>
+          <h2 class="case-h">{c.context}</h2>
+          <p>{project.summary}</p>
+          <h2 class="case-h">{c.role}</h2>
+          <p>{project.role}</p>
+        </div>
+        <aside>
+          <h2 class="case-h">{c.stack}</h2>
+          <ul class="chips" aria-label={c.stack}>{project.stack.map((s) => <li>{s}</li>)}</ul>
+          {project.facts && !project.decisions && (
+            <>
+              <h2 class="case-h">{c.numbers}</h2>
+              <dl class="mini-facts case-mini">
+                {project.facts.map(([value, label]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+              </dl>
+            </>
+          )}
+        </aside>
+      </div>
+
+      {project.decisions && (
+        <div class="wrap">
+          <div class="featured case-dark">
+            {project.facts && (
+              <dl class="facts case-facts">
+                {project.facts.map(([value, label]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+              </dl>
+            )}
+            <h4>{t.projects.decisions}</h4>
+            <div class="decisions">
+              {project.decisions.map(([heading, body]) => (
+                <div class="decision"><div><h5>{heading}</h5><p>{body}</p></div></div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {project.highlights && (
+        <div class="wrap case-done">
+          <h2 class="case-h">{c.done}</h2>
+          <ul class="ticks">{project.highlights.map((h) => <li>{h}</li>)}</ul>
+        </div>
+      )}
+
+      <div class="wrap">
+        <a class="case-next" href={caseUrl(lang, next.slug)}>
+          <span class="label">{c.next}</span>
+          <strong>{next.name}</strong>
+          <span>{next.tagline}</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section contact case-cta">
+      <div class="wrap">
+        <p class="label">{t.contact.label}</p>
+        <h2>{c.ctaTitle}</h2>
+        <p class="lead">{c.ctaText}</p>
+        <div class="links"><a class="btn btn-light" href={`${home}#contact`}>{c.ctaButton}</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <span>© {year} Amar Dia</span>
+      <span>{t.footer}</span>
+    </div>
+  </footer>
+</Base>

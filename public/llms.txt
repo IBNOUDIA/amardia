@@ -1,0 +1,47 @@
+# Amar Dia
+
+> Développeur full stack à Montréal (React, TypeScript, Node.js, PostgreSQL), diplômé d'une AEC Programmeur-Analyste de CDI Collège. Il conçoit et met en ligne des applications complètes, de la base de données à l'écran, avec des assistants IA intégrés (Gemini, OpenAI). Disponible dès février 2027, en télétravail ou en mode hybride à Montréal.
+>
+> Full stack developer in Montreal (React, TypeScript, Node.js, PostgreSQL) with a Programmer-Analyst AEC from CDI College. Available from February 2027, remote or hybrid in Montreal.
+
+Amar Dia a cofondé ACAFIS, un organisme au service des familles sénégalaises du Canada, dont il a développé la plateforme. Il a fondé Netbelset, une entreprise immatriculée au Québec (commerce en ligne Montréal-Dakar et création de sites web). Il a livré à distance des sites pour des clients en Guinée et au Sénégal. Avant le développement, il a coordonné la réception et l'expédition pendant six ans chez Groupe ALDO.
+
+Contact : [formulaire du portfolio](https://amardia.ca/#contact) · [LinkedIn](https://www.linkedin.com/in/amar-dia-dev) · [GitHub](https://github.com/IBNOUDIA)
+
+## Portfolio
+
+- [Portfolio en français](https://amardia.ca/): projets, compétences, parcours et contact
+- [Portfolio in English](https://amardia.ca/en/): projects, skills, background and contact
+- [Profil complet en texte](https://amardia.ca/llms-full.txt): le CV complet, en français et en anglais
+
+## Études de cas
+
+- [ACAFIS](https://amardia.ca/projets/acafis/) · [English](https://amardia.ca/en/projects/acafis/)
+- [Netbelset](https://amardia.ca/projets/netbelset/) · [English](https://amardia.ca/en/projects/netbelset/)
+- [Coop-ACAFIS](https://amardia.ca/projets/coop-acafis/) · [English](https://amardia.ca/en/projects/coop-acafis/)
+- [Sahama Services](https://amardia.ca/projets/sahama-services/) · [English](https://amardia.ca/en/projects/sahama-services/)
+- [EmaaSchool](https://amardia.ca/projets/emaaschool/) · [English](https://amardia.ca/en/projects/emaaschool/)
+
+## CV
+
+- [CV en français (PDF)](https://amardia.ca/CV_Amar_Dia_FR.pdf)
+- [Resume in English (PDF)](https://amardia.ca/CV_Amar_Dia_EN.pdf)
+
+## Projets
+
+- [ACAFIS](https://www.acafis.ca): plateforme bilingue d'une association (site public, espace membre, inscriptions et paiements, administration avec rôles et droits, assistants IA Kocc Barma). React 19, TypeScript, Supabase, PostgreSQL, Vitest, Playwright, GitHub Actions. [Code source](https://github.com/IBNOUDIA/AcafisCanada)
+- [Netbelset](https://netbelset.ca): plateforme de commerce en ligne Montréal-Dakar avec l'assistante Mbaya (OpenAI). Next.js 15, TypeScript, PostgreSQL, Prisma, Stripe.
+- [Coop-ACAFIS](https://coop-acafis.com): remise à niveau, sécurisation et référencement d'un site WordPress en production (projet d'habitation Cité-Jardin), avec l'agent IA Baobab.
+- [Sahama Services](https://sahama-services.com): site bilingue d'une entreprise de géolocalisation, de sécurité et d'énergie à Conakry (Guinée). Next.js 16, TypeScript.
+- [EmaaSchool](https://emaaschool.com): site et application installable d'une école privée à Dakar (Sénégal), avec assistant IA. React, Supabase.
+
+## Compétences
+
+- Langages : TypeScript, JavaScript, SQL, HTML, CSS ; notions de PHP, Python et Kotlin
+- Front-end : React, Next.js, Tailwind CSS, Vite
+- Back-end : Node.js, Express, API REST, fonctions serverless
+- Bases de données : PostgreSQL, Supabase, Prisma, MySQL, SQLite, MongoDB
+- IA appliquée : intégration des API OpenAI et Gemini
+- Qualité : Vitest, Playwright, GitHub Actions
+- Méthode : analyse des besoins, modélisation des données, prototypage, documentation, Scrum, Lean Six Sigma
+- Langues : français courant, anglais fonctionnel

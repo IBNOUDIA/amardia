@@ -9,20 +9,59 @@ interface Props {
   title: string;
   description: string;
   noindex?: boolean;
+  /** Adresses de la même page en français et en anglais (par défaut : l'accueil). */
+  alternates?: { fr: string; en: string };
+  /** Nœud schema.org de la page (par défaut : ProfilePage de l'accueil). */
+  pageLd?: Record<string, unknown>;
 }
-const { lang, title, description, noindex = false } = Astro.props;
+const { lang, title, description, noindex = false, alternates = { fr: '/', en: '/en/' }, pageLd } = Astro.props;
 const site = 'https://amardia.ca';
 const canonical = new URL(Astro.url.pathname, site).href;
+const altFr = new URL(alternates.fr, site).href;
+const altEn = new URL(alternates.en, site).href;
 const ogImage = `${site}/og.png`;
+const fr = lang === 'fr';
+// Données structurées (schema.org) lues par Google, Bing et les moteurs de recherche IA.
+const PERSON_ID = `${site}/#amar-dia`;
 const person = {
-  '@context': 'https://schema.org',
   '@type': 'Person',
+  '@id': PERSON_ID,
   name: 'Amar Dia',
-  jobTitle: lang === 'fr' ? 'Développeur full stack' : 'Full stack developer',
+  jobTitle: fr ? 'Développeur full stack' : 'Full stack developer',
+  description: fr
+    ? 'Développeur full stack à Montréal (React, TypeScript, Node.js, PostgreSQL). Conçoit et met en ligne des applications complètes avec des assistants IA intégrés.'
+    : 'Full stack developer in Montreal (React, TypeScript, Node.js, PostgreSQL). Designs and launches complete applications with built-in AI assistants.',
   url: site,
+  image: ogImage,
   email: 'mailto:diaamar757@gmail.com',
   address: { '@type': 'PostalAddress', addressLocality: 'Montréal', addressRegion: 'QC', addressCountry: 'CA' },
+  alumniOf: { '@type': 'CollegeOrUniversity', name: 'CDI Collège', address: { '@type': 'PostalAddress', addressLocality: 'Montréal', addressCountry: 'CA' } },
+  hasCredential: [
+    { '@type': 'EducationalOccupationalCredential', name: fr ? 'AEC Programmeur-Analyste' : 'AEC, Programmer-Analyst', credentialCategory: fr ? "Attestation d'études collégiales" : 'College diploma (AEC)' },
+    { '@type': 'EducationalOccupationalCredential', name: 'Lean Six Sigma White Belt', credentialCategory: 'Certification' },
+  ],
+  founder: { '@type': 'Organization', name: 'Netbelset', url: 'https://netbelset.ca' },
+  memberOf: { '@type': 'Organization', name: 'ACAFIS', url: 'https://www.acafis.ca' },
+  knowsLanguage: ['fr', 'en'],
+  knowsAbout: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Node.js', 'PostgreSQL', 'Supabase', 'Prisma', 'Tailwind CSS', 'REST API', 'OpenAI API', 'Gemini API', 'Vitest', 'Playwright', 'GitHub Actions', 'WordPress', 'Scrum', 'Lean Six Sigma'],
   sameAs: ['https://github.com/IBNOUDIA', 'https://www.linkedin.com/in/amar-dia-dev'],
+};
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    person,
+    { '@type': 'WebSite', '@id': `${site}/#site`, url: site, name: 'Amar Dia', inLanguage: ['fr-CA', 'en-CA'], author: { '@id': PERSON_ID } },
+    pageLd ?? {
+      '@type': 'ProfilePage',
+      '@id': `${canonical}#page`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: fr ? 'fr-CA' : 'en-CA',
+      isPartOf: { '@id': `${site}/#site` },
+      mainEntity: { '@id': PERSON_ID },
+    },
+  ],
 };
 ---
 <!doctype html>
@@ -36,9 +75,9 @@ const person = {
     <meta name="color-scheme" content="light" />
     {noindex && <meta name="robots" content="noindex" />}
     {!noindex && <link rel="canonical" href={canonical} />}
-    {!noindex && <link rel="alternate" hreflang="fr" href={`${site}/`} />}
-    {!noindex && <link rel="alternate" hreflang="en" href={`${site}/en/`} />}
-    {!noindex && <link rel="alternate" hreflang="x-default" href={`${site}/`} />}
+    {!noindex && <link rel="alternate" hreflang="fr" href={altFr} />}
+    {!noindex && <link rel="alternate" hreflang="en" href={altEn} />}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={altFr} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Amar Dia" />
@@ -50,7 +89,7 @@ const person = {
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content={lang === 'fr' ? 'fr_CA' : 'en_CA'} />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json" set:html={JSON.stringify(person)} />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   </head>
   <body>
     <slot />

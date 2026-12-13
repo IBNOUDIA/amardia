@@ -290,3 +290,35 @@ form .btn { justify-self: start; }
   .project-reverse .devices { order: -1; }
   .mini-facts > div { flex-direction: row-reverse; justify-content: space-between; align-items: baseline; }
 }
+
+/* Études de cas (/projets/<slug>/) */
+.case-hero { padding-top: clamp(2.25rem, 5vw, 3.75rem); background: linear-gradient(180deg, var(--sand), var(--cream) 78%); }
+.case-back { display: inline-block; margin-bottom: 1.6rem; font-weight: 600; font-size: .9375rem; color: var(--muted); text-decoration: none; }
+.case-back:hover { color: var(--terra); }
+.case-hero .lead { margin-top: 1rem; }
+.case-shot { margin: clamp(2rem, 4vw, 3rem) 0 0; }
+.case-body { padding-top: clamp(3rem, 6vw, 4.5rem); }
+.case-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.case-grid p { color: var(--muted); max-width: 62ch; }
+.case-h { font-size: clamp(1.4rem, 2.4vw, 1.75rem); margin: 2rem 0 .6rem; letter-spacing: -.01em; }
+.case-grid > div > .case-h:first-child, .case-grid > aside > .case-h:first-child { margin-top: 0; }
+.case-grid .chips { margin-top: .4rem; }
+.case-mini { grid-template-columns: 1fr; }
+.case-dark { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.case-dark .case-facts { margin-top: 0; }
+.case-done { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.case-done .ticks { max-width: 70ch; }
+.case-next { display: grid; gap: .3rem; margin-top: clamp(3rem, 6vw, 4.5rem); padding: clamp(1.4rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 18px; background: var(--white); text-decoration: none; transition: transform .18s ease, box-shadow .18s ease; }
+.case-next:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.case-next .label { margin-bottom: .2rem; }
+.case-next strong { font: 600 clamp(1.5rem, 2.6vw, 2rem)/1.15 var(--display); }
+.case-next strong::after { content: ' →'; color: var(--terra); }
+.case-next span:last-child { color: var(--muted); }
+.case-cta .lead { margin-top: 1rem; }
+@media (max-width: 960px) {
+  .case-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .case-next { transition: none; }
+  .case-next:hover { transform: none; }
+}
