@@ -120,6 +120,8 @@ export const content = {
             where: 'Conakry, Guinée',
             tagline: "Site bilingue d'une entreprise de géolocalisation, de sécurité et d'énergie.",
             seoTitle: "Site bilingue d'une entreprise de géolocalisation",
+            summary:
+              "Sahama Services, à Conakry, travaille dans la géolocalisation, la sécurité et l'énergie. J'ai réalisé son site bilingue avec Netbelset : il présente ces trois activités et leurs réalisations, recueille les demandes de devis, et offre un espace client et un assistant aux visiteurs. Je l'ai remis au client avec un dossier d'accès, un schéma du fonctionnement et une formation, pour qu'il modifie lui-même ses textes et ses photos.",
             alt: "Page d'accueil de sahama-services.com",
             domain: 'sahama-services.com',
             highlights: [
@@ -135,6 +137,8 @@ export const content = {
             where: 'Dakar, Sénégal',
             tagline: "Site et application installable d'une école privée, de la crèche à l'élémentaire. J'en assure aussi le support technique.",
             seoTitle: "Site et application d'une école à Dakar",
+            summary:
+              "EmaaSchool est une école privée de Dakar, de la crèche à l'élémentaire. Son site est à la fois une vitrine pour les familles et un outil de travail pour l'équipe : inscriptions en ligne avec pièces jointes, e-learning, annonces et comptes par rôles. J'en assure le support technique : refonte complète aux couleurs du nouveau logo, audit de sécurité de la base Supabase et espace administration repensé, pour que la direction et le personnel le gèrent eux-mêmes.",
             alt: "Page d'accueil d'emaaschool.com",
             domain: 'emaaschool.com',
             highlights: [
@@ -365,6 +369,8 @@ export const content = {
             where: 'Conakry, Guinea',
             tagline: 'Bilingual website of a GPS tracking, security and energy company.',
             seoTitle: 'Bilingual website for a GPS tracking company',
+            summary:
+              'Sahama Services, based in Conakry, works in GPS tracking, security and energy. I built its bilingual website through Netbelset: it presents these three activities and their projects, collects quote requests, and offers a client area and a chat assistant for visitors. I handed it over with an access guide, a system diagram and training, so the client can update its own text and photos.',
             alt: 'Home page of sahama-services.com',
             domain: 'sahama-services.com',
             highlights: [
@@ -380,6 +386,8 @@ export const content = {
             where: 'Dakar, Senegal',
             tagline: 'Website and installable app of a private school, from nursery to elementary. I also provide its technical support.',
             seoTitle: 'Website and app for a school in Dakar',
+            summary:
+              'EmaaSchool is a private school in Dakar, from nursery to elementary. Its website is both a showcase for families and a working tool for the staff: online enrolment with attachments, e-learning, announcements and role-based accounts. I provide its technical support: a full redesign in the colours of the new logo, a security audit of the Supabase database and a rethought admin area, so the principal and staff can run it themselves.',
             alt: 'Home page of emaaschool.com',
             domain: 'emaaschool.com',
             highlights: [
