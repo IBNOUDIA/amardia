@@ -40,7 +40,7 @@ export const content = {
     proof: [
       { value: '5', label: 'sites et plateformes en ligne' },
       { value: '47', label: 'tables de données modélisées' },
-      { value: '4', label: 'assistants IA intégrés' },
+      { value: '5', label: 'assistants IA intégrés' },
       { value: '6 ans', label: 'à coordonner les opérations chez Groupe ALDO' },
     ],
     projects: {
@@ -138,7 +138,7 @@ export const content = {
             tagline: "Site et application installable d'une école privée, de la crèche à l'élémentaire. J'en assure aussi le support technique.",
             seoTitle: "Site et application d'une école à Dakar",
             summary:
-              "EmaaSchool est une école privée de Dakar, de la crèche à l'élémentaire. Son site est à la fois une vitrine pour les familles et un outil de travail pour l'équipe : inscriptions en ligne avec pièces jointes, e-learning, annonces et comptes par rôles. J'en assure le support technique : refonte complète aux couleurs du nouveau logo, audit de sécurité de la base Supabase et espace administration repensé, pour que la direction et le personnel le gèrent eux-mêmes.",
+              "EmaaSchool est une école privée de Dakar, de la crèche à l'élémentaire. Son site est à la fois une vitrine pour les familles et un outil de travail pour l'équipe : inscriptions en ligne avec pièces jointes, e-learning, annonces et comptes par rôles. J'en assure le support technique : refonte complète aux couleurs du nouveau logo, audit de sécurité de la base Supabase, espace administration repensé avec un assistant IA de gestion, et galerie photo des activités, pour que la direction et le personnel le gèrent eux-mêmes.",
             alt: "Page d'accueil d'emaaschool.com",
             domain: 'emaaschool.com',
             highlights: [
@@ -146,7 +146,10 @@ export const content = {
               "Audit : sécurité des rôles à l'inscription, pages légales, vitesse de chargement",
               'Espace administration repensé : tâches à traiter, chiffres clés, gestion des annonces',
               'Gestion des comptes par rôles (gestionnaire, admin, enseignant, parent), avec journal des actions',
-              "Audit de sécurité Supabase : accès aux données et aux fichiers resserrés, pièces jointes des inscriptions ouvertes par liens temporaires",
+              "Audit de sécurité Supabase : accès aux données et aux fichiers resserrés, pièces jointes et photos d'élèves ouvertes par liens temporaires",
+              "Assistant IA de gestion pour la direction : il ne reçoit que des totaux, sans renseignements personnels",
+              'Galerie photo par albums, publics ou réservés aux familles, gérée par le personnel',
+              "Vérification des certificats par code QR et courriels automatiques adressés au bon service (secrétariat, comptabilité)",
               'Inscriptions en ligne, e-learning, assistant IA « Emaa Lion », installable (PWA)',
             ],
             stack: ['React', 'Vite', 'Tailwind CSS', 'Supabase', 'Resend', 'PWA'],
@@ -289,7 +292,7 @@ export const content = {
     proof: [
       { value: '5', label: 'sites and platforms online' },
       { value: '47', label: 'data tables modeled' },
-      { value: '4', label: 'AI assistants integrated' },
+      { value: '5', label: 'AI assistants integrated' },
       { value: '6 yrs', label: 'coordinating operations at ALDO Group' },
     ],
     projects: {
@@ -387,7 +390,7 @@ export const content = {
             tagline: 'Website and installable app of a private school, from nursery to elementary. I also provide its technical support.',
             seoTitle: 'Website and app for a school in Dakar',
             summary:
-              'EmaaSchool is a private school in Dakar, from nursery to elementary. Its website is both a showcase for families and a working tool for the staff: online enrolment with attachments, e-learning, announcements and role-based accounts. I provide its technical support: a full redesign in the colours of the new logo, a security audit of the Supabase database and a rethought admin area, so the principal and staff can run it themselves.',
+              'EmaaSchool is a private school in Dakar, from nursery to elementary. Its website is both a showcase for families and a working tool for the staff: online enrolment with attachments, e-learning, announcements and role-based accounts. I provide its technical support: a full redesign in the colours of the new logo, a security audit of the Supabase database, a rethought admin area with an AI management assistant, and a photo gallery of school activities, so the principal and staff can run it themselves.',
             alt: 'Home page of emaaschool.com',
             domain: 'emaaschool.com',
             highlights: [
@@ -395,7 +398,10 @@ export const content = {
               'Audit: role security at sign-up, legal pages, loading speed',
               'Redesigned admin area: items to handle, key figures, announcement management',
               'Role-based account management (manager, admin, teacher, parent), with an activity log',
-              'Supabase security audit: tighter access to data and files, enrollment attachments opened through expiring links',
+              'Supabase security audit: tighter access to data and files, enrollment attachments and student photos opened through expiring links',
+              'AI management assistant for the principal: it only receives totals, with no personal information',
+              'Photo gallery by album, public or for families only, run by the staff',
+              'Certificate verification by QR code and automatic emails routed to the right office (front office, accounting)',
               'Online enrollment, e-learning, "Emaa Lion" AI assistant, installable (PWA)',
             ],
             stack: ['React', 'Vite', 'Tailwind CSS', 'Supabase', 'Resend', 'PWA'],
