@@ -45,7 +45,3 @@ Répondre et écrire en français ; le site est bilingue (`/` en français, `/en
   pour l'ouvrir), puis fusionner dans `main` sur son accord.
 - Messages de commit en français, terminés par la ligne `Co-Authored-By` demandée par Claude Code.
 - Ne jamais committer de clé API ni `.env*`. Le dossier `linkedin/` (photo et bannière LinkedIn) reste hors de Git.
-
-## À faire
-
-- Remplacer la photo du portrait (`src/assets/amar-cut.webp`), lissée et recolorée, par une nouvelle photo d'Amar.
