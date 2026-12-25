@@ -1,6 +1,6 @@
 # Amar Dia
 
-**Développeur full stack | React, TypeScript, Node.js, PostgreSQL**
+**Développeur full stack junior | React, TypeScript, Node.js, PostgreSQL**
 
 Montréal, QC · 514 770-7757 · diaamar757@gmail.com · [amardia.ca](https://amardia.ca) · [linkedin.com/in/amar-dia-dev](https://www.linkedin.com/in/amar-dia-dev) · [github.com/IBNOUDIA](https://github.com/IBNOUDIA)
 
@@ -48,9 +48,11 @@ Développeur full stack diplômé d'une AEC Programmeur-Analyste (CDI Collège).
 - **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend* : site bilingue avec espace client et assistant ; remis avec un dossier d'accès et une formation.
 - **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Vite, Tailwind CSS, Supabase* : site d'une école privée (inscriptions en ligne, e-learning, galerie photo, assistant IA, installable sur téléphone). Audit de sécurité Supabase, refonte complète aux couleurs du nouveau logo, espace administration avec comptes par rôles et assistant IA de gestion (totaux seulement, sans renseignements personnels), vidéo de présentation ; support technique de l'école.
 
+**Assistant d'apprentissage IA (prototype)** : assistant IA, quiz et mises en situation pour former des moniteurs de conduite, conçu à partir de mon expérience de moniteur et tuteur ; sans données réelles d'élèves (Loi 25).
+
 ## Expérience professionnelle
 
-**Stagiaire développeur web, ACAFIS** | Montréal | Novembre 2026 à février 2027
+**Stagiaire développeur web (stage de fin d'AEC), ACAFIS** | Montréal | Novembre 2026 à février 2027
 
 - Développé les modules Planification (calendrier, réunions, tâches du Bureau) et Partenariats (ententes, échéances, historique des échanges) de l'administration d'acafis.ca, puis intégré les modules Paiements des événements et Rôles et droits, avec tests automatisés et intégration continue.
 - Remis à niveau et sécurisé le site WordPress de la Coop-ACAFIS : WordPress 6.1 à 7.1, PHP 8.0 à 8.2, pare-feu et en-têtes de sécurité, sans perte de données.

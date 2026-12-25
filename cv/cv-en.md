@@ -1,6 +1,6 @@
 # Amar Dia
 
-**Full Stack Developer | React, TypeScript, Node.js, PostgreSQL**
+**Junior Full Stack Developer | React, TypeScript, Node.js, PostgreSQL**
 
 Montreal, QC · 514 770-7757 · diaamar757@gmail.com · [amardia.ca](https://amardia.ca) · [linkedin.com/in/amar-dia-dev](https://www.linkedin.com/in/amar-dia-dev) · [github.com/IBNOUDIA](https://github.com/IBNOUDIA)
 
@@ -48,9 +48,11 @@ Full stack developer with a Programmer-Analyst AEC from CDI College. I designed 
 - **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend*: bilingual website with a client area and an assistant; handed over with an access guide and training.
 - **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Vite, Tailwind CSS, Supabase*: private school website (online enrollment, e-learning, photo gallery, AI assistant, installable on phones). Supabase security audit, full redesign around the new logo, admin area with role-based accounts and an AI management assistant (totals only, no personal information), presentation video; ongoing technical support for the school.
 
+**AI learning assistant (prototype)**: AI assistant, quizzes and scenarios to train driving instructors, designed from my experience as an instructor and tutor; built without real student data (Law 25).
+
 ## Work experience
 
-**Web Developer Intern, ACAFIS** | Montreal | November 2026 to February 2027
+**Web Developer Intern (final AEC internship), ACAFIS** | Montreal | November 2026 to February 2027
 
 - Built the Planning (calendar, meetings, board tasks) and Partnerships (agreements, renewal dates, history of exchanges) modules of the acafis.ca admin area, then integrated the Event payments and Roles and permissions modules, with automated tests and continuous integration.
 - Upgraded and secured the Coop-ACAFIS WordPress site: WordPress 6.1 to 7.1, PHP 8.0 to 8.2, firewall and security headers, with no data loss.

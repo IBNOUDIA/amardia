@@ -146,6 +146,8 @@ h5 { font-size: 1.0625rem; font-weight: 700; margin-bottom: .2rem; }
 .phone img { width: 100%; border-radius: 17px; }
 .project-text > p:not(.tag):not(.tagline) { color: var(--muted); }
 .project-reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); }
+.project-solo { grid-template-columns: minmax(0, 46rem); }
+.project-solo .goals { margin-top: 1.1rem; }
 .project-reverse .browser-soft { margin-right: 0; margin-left: 8%; }
 .mini-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-top: 1.2rem; }
 .mini-facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: .15rem; padding: .8rem .9rem; background: var(--white); border: 1px solid var(--line); border-radius: 14px; }

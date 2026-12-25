@@ -216,6 +216,17 @@ const skillIcons = [
           </div>
         </article>
 
+        <article class="project project-solo" data-reveal>
+          <div class="project-text">
+            <p class="tag">{p.prototype.status}</p>
+            <h3>{p.prototype.name}</h3>
+            <p class="tagline">{p.prototype.tagline}</p>
+            <p>{p.prototype.summary}</p>
+            <ul class="ticks">{p.prototype.highlights.map((h) => <li>{h}</li>)}</ul>
+            <p class="goals"><strong>{p.prototype.goalsTitle}</strong> {p.prototype.goals}</p>
+          </div>
+        </article>
+
         <div class="clients-head" data-reveal>
           <h3>{p.clients.title}</h3>
           <p>{p.clients.intro}</p>

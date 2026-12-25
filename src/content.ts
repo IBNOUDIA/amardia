@@ -28,7 +28,7 @@ export const content = {
     cvUrl: '/CV_Amar_Dia_FR.pdf',
     nav: { projects: 'Projets', skills: 'Compétences', path: 'Parcours', contact: 'Contact', cv: 'CV', switchLabel: 'EN', switchHref: '/en/', switchName: 'Read in English' },
     hero: {
-      kicker: 'Développeur full stack · Montréal',
+      kicker: 'Développeur full stack junior · Montréal',
       title: "Des applications complètes, <em>de la base de données à l'écran.</em>",
       lead: "Je m'appelle Amar Dia. J'analyse le besoin, je modélise les données, je développe et je mets en ligne. Mes projets répondent à de vrais besoins : une association au service des familles et une entreprise de commerce en ligne.",
       primary: 'Voir mes projets',
@@ -107,6 +107,22 @@ export const content = {
           'Agent IA Baobab (Chatbase) : explique le projet Cité-Jardin aux futurs acquéreurs et les oriente vers les bonnes démarches',
         ],
         stack: ['WordPress', 'PHP 8.2', 'Elementor', 'cPanel', 'Wordfence', 'DNS', 'Search Console', 'Chatbase'],
+      },
+      prototype: {
+        name: "Assistant d'apprentissage IA",
+        status: 'Prototype · en démonstration',
+        tagline: 'Former des moniteurs de conduite avec un assistant IA, des quiz et des mises en situation.',
+        summary:
+          "Former un moniteur demande de maîtriser la pédagogie, la réglementation et des situations réelles, avec peu d'outils numériques adaptés : les apprentis révisent seuls et les tuteurs répètent les mêmes explications. Moniteur et tuteur d'apprentis moniteurs moi-même, j'ai conçu et développé ce prototype à partir de ce que je vois sur le terrain : définition des besoins, base de connaissances et interface.",
+        highlights: [
+          "Assistant IA qui répond aux questions de formation, en français, à partir d'une base de connaissances contrôlée",
+          "Quiz d'entraînement avec rétroaction immédiate",
+          'Mises en situation : scénarios de conduite et de pédagogie à analyser',
+          "Conçu sans données réelles d'élèves, dans le respect de la Loi 25",
+        ],
+        goalsTitle: 'Objectifs visés :',
+        goals:
+          "Réduire le temps de révision des apprentis et les explications répétées des tuteurs, uniformiser la formation d'un groupe à l'autre et la rendre accessible en tout temps sur mobile. L'approche se transpose à d'autres formations réglementées, comme la sécurité ou les premiers soins.",
       },
       clients: {
         title: 'Sites clients livrés à distance',
@@ -208,7 +224,7 @@ export const content = {
       title: 'Un développeur qui connaît le terrain.',
       intro: "Avant le code, j'ai coordonné des équipes et formé des collègues. Je sais ce qu'un outil doit faire pour les gens qui s'en servent chaque jour.",
       items: [
-        { when: 'Nov. 2026 – févr. 2027', what: 'Stagiaire développeur web', where: 'ACAFIS, Montréal', detail: "Modules Planification, Partenariats, Paiements des événements et Rôles et droits de l'espace administrateur d'acafis.ca, avec tests automatisés et intégration continue. Remise à niveau, sécurisation et référencement du site de la Coop-ACAFIS." },
+        { when: 'Nov. 2026 – févr. 2027', what: "Stagiaire développeur web (stage de fin d'AEC)", where: 'ACAFIS, Montréal', detail: "Stage de fin d'AEC (CDI Collège), effectué au sein de l'association que j'ai cofondée. Modules Planification, Partenariats, Paiements des événements et Rôles et droits de l'espace administrateur d'acafis.ca, avec tests automatisés et intégration continue. Remise à niveau, sécurisation et référencement du site de la Coop-ACAFIS." },
         { when: '2024 – 2026', what: 'AEC Programmeur-Analyste', where: 'CDI Collège, Montréal', detail: 'Analyse, modélisation, développement web et mobile, bases de données et documentation.' },
         { when: 'Depuis 2026', what: 'Fondateur et développeur', where: 'Netbelset, Montréal', detail: 'Lancement d\'une entreprise immatriculée au Québec : boutique en ligne et services numériques, dont la création de sites web livrés à distance (Sahama Services, EmaaSchool) et le support technique d\'EmaaSchool.' },
         { when: 'Depuis mai 2024', what: "Moniteur de conduite et tuteur d'apprentis moniteurs", where: 'Tecnic Driving School, Montréal', detail: "Évaluer chaque élève, adapter l'enseignement et suivre sa progression ; accompagner les apprentis moniteurs dans leur formation." },
@@ -282,7 +298,7 @@ export const content = {
     cvUrl: '/CV_Amar_Dia_EN.pdf',
     nav: { projects: 'Projects', skills: 'Skills', path: 'Background', contact: 'Contact', cv: 'Resume', switchLabel: 'FR', switchHref: '/', switchName: 'Lire en français' },
     hero: {
-      kicker: 'Full stack developer · Montreal',
+      kicker: 'Junior full stack developer · Montreal',
       title: 'Complete applications, <em>from the database to the screen.</em>',
       lead: "I'm Amar Dia. I analyze the need, model the data, build the application and put it online. My projects meet real needs: an association serving families and an online commerce business.",
       primary: 'See my projects',
@@ -361,6 +377,22 @@ export const content = {
           'Baobab AI agent (Chatbase): explains the Cité-Jardin project to future buyers and points them to the right steps',
         ],
         stack: ['WordPress', 'PHP 8.2', 'Elementor', 'cPanel', 'Wordfence', 'DNS', 'Search Console', 'Chatbase'],
+      },
+      prototype: {
+        name: 'AI learning assistant',
+        status: 'Prototype · in demo',
+        tagline: 'Training driving instructors with an AI assistant, quizzes and real-life scenarios.',
+        summary:
+          'Training an instructor means mastering teaching, regulations and real situations, with few suitable digital tools: trainees review alone and tutors repeat the same explanations. As a driving instructor who also tutors trainee instructors, I designed and built this prototype from what I see on the job: requirements, knowledge base and interface.',
+        highlights: [
+          'AI assistant that answers training questions in French, from a controlled knowledge base',
+          'Practice quizzes with instant feedback',
+          'Scenarios: driving and teaching situations to analyze',
+          "Built without any real student data, in line with Quebec's Law 25",
+        ],
+        goalsTitle: 'Goals:',
+        goals:
+          'Cut trainees\' review time and tutors\' repeated explanations, keep training consistent from one group to the next and make it available anytime on mobile. The approach carries over to other regulated training, such as safety or first aid.',
       },
       clients: {
         title: 'Client websites delivered remotely',
@@ -462,7 +494,7 @@ export const content = {
       title: 'A developer who knows the field.',
       intro: 'Before code, I coordinated teams and trained colleagues. I know what a tool has to do for the people who use it every day.',
       items: [
-        { when: 'Nov. 2026 – Feb. 2027', what: 'Web developer intern', where: 'ACAFIS, Montreal', detail: 'Planning, Partnerships, Event payments and Roles and permissions modules in the acafis.ca admin area, with automated tests and continuous integration. Upgrading, securing and improving the search visibility of the Coop-ACAFIS website.' },
+        { when: 'Nov. 2026 – Feb. 2027', what: 'Web developer intern (final AEC internship)', where: 'ACAFIS, Montreal', detail: 'Final internship of my AEC (CDI College), carried out within the association I co-founded. Planning, Partnerships, Event payments and Roles and permissions modules in the acafis.ca admin area, with automated tests and continuous integration. Upgrading, securing and improving the search visibility of the Coop-ACAFIS website.' },
         { when: '2024 – 2026', what: 'AEC, Programmer-Analyst', where: 'CDI College, Montreal', detail: 'Analysis, modeling, web and mobile development, databases and documentation.' },
         { when: 'Since 2026', what: 'Founder and developer', where: 'Netbelset, Montreal', detail: 'Launching a Quebec-registered business: online store and digital services, including websites delivered remotely (Sahama Services, EmaaSchool) and technical support for EmaaSchool.' },
         { when: 'Since May 2024', what: 'Driving instructor and mentor to apprentice instructors', where: 'Tecnic Driving School, Montreal', detail: 'Assessing each student, adapting the teaching and tracking progress; mentoring apprentice instructors through their training.' },

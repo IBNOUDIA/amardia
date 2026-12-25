@@ -45,8 +45,8 @@ const roles: Record<Slug, Record<Lang, string>> = {
     en: 'Founder of the business and developer of the platform: analysis, data modeling, development and launch.',
   },
   'coop-acafis': {
-    fr: 'Stagiaire développeur web (ACAFIS) : remise à niveau, sécurisation, performance, conformité et référencement du site.',
-    en: 'Web developer intern (ACAFIS): upgrade, security, performance, compliance and search visibility of the site.',
+    fr: "Stagiaire développeur web, stage de fin d'AEC à ACAFIS : remise à niveau, sécurisation, performance, conformité et référencement du site.",
+    en: 'Web developer intern, final AEC internship at ACAFIS: upgrade, security, performance, compliance and search visibility of the site.',
   },
   'sahama-services': {
     fr: 'Via Netbelset, mon entreprise, à distance : analyse du besoin avec le client, développement, mise en ligne et remise avec formation.',
