@@ -43,6 +43,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.12; letter-spacing: -
 .label::before { content: ''; width: 28px; height: 2px; background: var(--ochre); }
 .tag { display: inline-block; margin-bottom: .6rem; }
 .lead { font-size: clamp(1.125rem, 1.6vw, 1.25rem); line-height: 1.6; color: var(--muted); max-width: 54ch; }
+.hero-stack { margin-top: .9rem; font-family: var(--mono); font-size: .85rem; line-height: 1.6; color: var(--forest); max-width: 54ch; }
 .tagline { font-weight: 600; margin: .5rem 0 .85rem; }
 
 /* Buttons */

@@ -38,7 +38,7 @@ Full stack developer with a Programmer-Analyst AEC from CDI College. I designed 
 
 *Next.js 15, TypeScript, PostgreSQL, Prisma, Stripe, OpenAI, Zustand, Zod*
 
-- Built a bilingual store: cart, prices in Canadian dollars or CFA francs, order tracking and Stripe payments being finalized.
+- Built a bilingual store: cart, prices in Canadian dollars or CFA francs, order tracking and Stripe payments live since December 2026 (signed webhook, refunds from the admin area).
 - Modeled 24 entities with Prisma and validated API requests with Zod.
 - Created a made-to-measure clothing configurator with guided measurements in five steps.
 - Integrated the Mbaya assistant (OpenAI): trilingual, voice, photo and PDF analysis, order tracking.

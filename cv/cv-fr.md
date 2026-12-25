@@ -38,7 +38,7 @@ Développeur full stack diplômé d'une AEC Programmeur-Analyste (CDI Collège).
 
 *Next.js 15, TypeScript, PostgreSQL, Prisma, Stripe, OpenAI, Zustand, Zod*
 
-- Développé une boutique bilingue : panier, prix en dollars canadiens ou en francs CFA, suivi de commande et paiement Stripe en cours de finalisation.
+- Développé une boutique bilingue : panier, prix en dollars canadiens ou en francs CFA, suivi de commande et paiement Stripe en production depuis décembre 2026 (webhook signé, remboursement depuis l'administration).
 - Modélisé 24 entités avec Prisma et validé les requêtes de l'API avec Zod.
 - Créé un configurateur de vêtements sur mesure avec prise de mensurations guidée en cinq étapes.
 - Intégré l'assistante Mbaya (OpenAI) : trilingue, voix, analyse de photos et de PDF, suivi de commande.

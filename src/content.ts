@@ -36,6 +36,7 @@ export const content = {
       status: 'Disponible dès février 2027 · télétravail ou hybride à Montréal',
       place: 'Montréal · Dakar',
       badge: 'Assistants IA en français, en anglais et en wolof',
+      stack: 'React · Next.js · TypeScript · Node.js · PostgreSQL · Supabase · Stripe · OpenAI · Gemini',
     },
     proof: [
       { value: '5', label: 'sites et plateformes en ligne' },
@@ -74,14 +75,15 @@ export const content = {
       },
       netbelset: {
         name: 'Netbelset',
-        status: 'Lancement prochain',
+        status: 'En production',
         tagline: 'Mon entreprise de commerce en ligne, entre Montréal et Dakar.',
         summary:
-          'Plateforme de commerce bilingue pour des cosmétiques, des produits pour bébés et de la mode sur mesure. Elle gère le panier, les prix en dollars canadiens ou en francs CFA et le suivi des commandes. Le paiement Stripe est en cours de finalisation. L\'entreprise offre aussi la création de sites web.',
+          'Plateforme de commerce bilingue pour des cosmétiques, des produits pour bébés et de la mode sur mesure. Elle gère le panier, les prix en dollars canadiens ou en francs CFA et le suivi des commandes. Le paiement par carte (Stripe) est en production depuis décembre 2026, avec les frais d\'expédition inclus dans le total et le remboursement depuis l\'administration ; Interac, Wave et Orange Money sont validés à la main. L\'entreprise offre aussi la création de sites web.',
         alt: "Page d'accueil de netbelset.ca",
         highlights: [
           "Configurateur sur mesure : modèle, tissu, mensurations guidées et message à l'artisan",
           'Assistante Mbaya : français, anglais et wolof, voix, analyse de photos et de PDF, suivi de commande',
+          'Paiement Stripe en production : webhook signé, courriel de confirmation, remise en stock des paiements abandonnés et remboursement en un clic',
           '24 modèles de données avec Prisma et validation des requêtes avec Zod',
         ],
         stack: ['Next.js 15', 'TypeScript', 'PostgreSQL', 'Prisma', 'Stripe', 'OpenAI', 'Zustand', 'Zod'],
@@ -220,8 +222,8 @@ export const content = {
     },
     contact: {
       label: 'Contact',
-      title: 'Un poste ou un projet à me proposer ?',
-      lead: 'Écrivez-moi quelques lignes sur votre besoin. Je vous répondrai personnellement.',
+      title: 'Un poste de développeur à me proposer ?',
+      lead: "Écrivez-moi quelques lignes sur le poste et l'équipe. Pour un projet de site web, écrivez-moi aussi : je réponds personnellement.",
       cvLabel: 'Télécharger mon CV',
       name: 'Nom',
       email: 'Courriel',
@@ -288,6 +290,7 @@ export const content = {
       status: 'Available from February 2027 · remote or hybrid in Montreal',
       place: 'Montreal · Dakar',
       badge: 'AI assistants in French, English and Wolof',
+      stack: 'React · Next.js · TypeScript · Node.js · PostgreSQL · Supabase · Stripe · OpenAI · Gemini',
     },
     proof: [
       { value: '5', label: 'sites and platforms online' },
@@ -326,14 +329,15 @@ export const content = {
       },
       netbelset: {
         name: 'Netbelset',
-        status: 'Launching soon',
+        status: 'Live',
         tagline: 'My online commerce business, between Montreal and Dakar.',
         summary:
-          'A bilingual commerce platform for cosmetics, baby products and made-to-measure fashion. It handles the cart, prices in Canadian dollars or CFA francs and order tracking. Stripe payments are being finalized. The business also offers website creation.',
+          'A bilingual commerce platform for cosmetics, baby products and made-to-measure fashion. It handles the cart, prices in Canadian dollars or CFA francs and order tracking. Card payments (Stripe) have been live since December 2026, with shipping included in the total and refunds from the admin area; Interac, Wave and Orange Money are confirmed by hand. The business also offers website creation.',
         alt: 'Home page of netbelset.ca',
         highlights: [
           'Made-to-measure configurator: style, fabric, guided measurements and a message to the artisan',
           'Mbaya assistant: French, English and Wolof, voice, photo and PDF analysis, order tracking',
+          'Stripe payments in production: signed webhook, confirmation email, restocking of abandoned payments and one-click refunds',
           '24 data models with Prisma and request validation with Zod',
         ],
         stack: ['Next.js 15', 'TypeScript', 'PostgreSQL', 'Prisma', 'Stripe', 'OpenAI', 'Zustand', 'Zod'],
@@ -472,8 +476,8 @@ export const content = {
     },
     contact: {
       label: 'Contact',
-      title: 'Have a job or a project in mind?',
-      lead: 'Send me a few lines about what you need. I will reply personally.',
+      title: 'Have a developer role for me?',
+      lead: 'Send me a few lines about the role and the team. For a website project, write to me too: I reply personally.',
       cvLabel: 'Download my resume',
       name: 'Name',
       email: 'Email',

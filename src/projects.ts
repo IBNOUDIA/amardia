@@ -49,12 +49,12 @@ const roles: Record<Slug, Record<Lang, string>> = {
     en: 'Web developer intern (ACAFIS): upgrade, security, performance, compliance and search visibility of the site.',
   },
   'sahama-services': {
-    fr: 'Développeur pour Netbelset, à distance : analyse du besoin avec le client, développement, mise en ligne et remise avec formation.',
-    en: 'Developer for Netbelset, working remotely: requirements analysis with the client, development, launch and handover with training.',
+    fr: 'Via Netbelset, mon entreprise, à distance : analyse du besoin avec le client, développement, mise en ligne et remise avec formation.',
+    en: 'Through Netbelset, my own business, working remotely: requirements analysis with the client, development, launch and handover with training.',
   },
   emaaschool: {
-    fr: "Développeur pour Netbelset, à distance : audit, refonte complète, espace administration, vidéo de présentation et support technique de l'école.",
-    en: "Developer for Netbelset, working remotely: audit, full redesign, admin area, presentation video and the school's technical support.",
+    fr: "Via Netbelset, mon entreprise, à distance : audit, refonte complète, espace administration, vidéo de présentation et support technique de l'école.",
+    en: "Through Netbelset, my own business, working remotely: audit, full redesign, admin area, presentation video and the school's technical support.",
   },
 };
 

@@ -83,7 +83,12 @@ const a = content[lang].assistant;
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
   @media (max-width: 520px) {
-    .assistant { right: 12px; bottom: 12px; left: 12px; display: flex; justify-content: flex-end; }
+    /* Le conteneur occupe toute la largeur : il laisse passer les touches, seuls la bulle et le panneau les captent */
+    .assistant { right: 12px; bottom: 12px; left: 12px; display: flex; justify-content: flex-end; pointer-events: none; }
+    .assistant > * { pointer-events: auto; }
+    /* Bulle ronde, sans texte, pour ne pas masquer les captures et le formulaire */
+    .assistant-launch { padding: .8rem; }
+    .assistant-launch span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .assistant-panel { width: 100%; height: min(78vh, 620px); }
   }
   @media (prefers-reduced-motion: reduce) { .assistant-launch { transition: none; } }
