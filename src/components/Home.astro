@@ -224,6 +224,8 @@ const skillIcons = [
             <p>{p.prototype.summary}</p>
             <ul class="ticks">{p.prototype.highlights.map((h) => <li>{h}</li>)}</ul>
             <p class="goals"><strong>{p.prototype.goalsTitle}</strong> {p.prototype.goals}</p>
+            <ul class="chips" aria-label="Stack">{p.prototype.stack.map((s) => <li>{s}</li>)}</ul>
+            <div class="links"><a class="btn" href={links.prototype} target="_blank" rel="noopener">{p.prototype.demo}</a></div>
           </div>
         </article>
 

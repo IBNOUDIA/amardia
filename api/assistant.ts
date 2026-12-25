@@ -69,6 +69,7 @@ function siteFacts(lang: 'fr' | 'en'): string {
     `${p.prototype.name} (${p.prototype.status}) : ${p.prototype.tagline} ${p.prototype.summary}`,
     ...p.prototype.highlights.map((h) => `${p.prototype.name} : ${h}`),
     `${p.prototype.name}, ${p.prototype.goalsTitle} ${p.prototype.goals}`,
+    `${p.prototype.name}, stack : ${p.prototype.stack.join(', ')} ; démonstration : ${links.prototype}`,
     ...t.skills.groups.map((g) => `${g.name} : ${g.items.join(', ')}`),
     ...t.path.items.map((i) => `${i.when} — ${i.what}, ${i.where} : ${i.detail}`),
     ...t.path.extras.map(([k, v]) => `${k} : ${v}`),

@@ -48,7 +48,7 @@ Développeur full stack diplômé d'une AEC Programmeur-Analyste (CDI Collège).
 - **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend* : site bilingue avec espace client et assistant ; remis avec un dossier d'accès et une formation.
 - **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Vite, Tailwind CSS, Supabase* : site d'une école privée (inscriptions en ligne, e-learning, galerie photo, assistant IA, installable sur téléphone). Audit de sécurité Supabase, refonte complète aux couleurs du nouveau logo, espace administration avec comptes par rôles et assistant IA de gestion (totaux seulement, sans renseignements personnels), vidéo de présentation ; support technique de l'école.
 
-**Assistant d'apprentissage IA (prototype)** : assistant IA, quiz et mises en situation pour former des moniteurs de conduite, conçu à partir de mon expérience de moniteur et tuteur ; sans données réelles d'élèves (Loi 25).
+**Assistant d'apprentissage IA (prototype)** | [démo](https://apprentissage-plus-demo.vercel.app) | *React, Next.js, TypeScript, OpenAI, Vercel* : assistant IA, quiz et mises en situation pour former des moniteurs de conduite, conçu à partir de mon expérience de moniteur et tuteur ; sans données réelles d'élèves (Loi 25).
 
 ## Expérience professionnelle
 

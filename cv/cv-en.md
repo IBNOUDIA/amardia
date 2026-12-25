@@ -48,7 +48,7 @@ Full stack developer with a Programmer-Analyst AEC from CDI College. I designed 
 - **Sahama Services**, Conakry | [sahama-services.com](https://sahama-services.com) | *Next.js 16, TypeScript, Tailwind CSS, Google Maps, Resend*: bilingual website with a client area and an assistant; handed over with an access guide and training.
 - **EmaaSchool**, Dakar | [emaaschool.com](https://emaaschool.com) | *React, Vite, Tailwind CSS, Supabase*: private school website (online enrollment, e-learning, photo gallery, AI assistant, installable on phones). Supabase security audit, full redesign around the new logo, admin area with role-based accounts and an AI management assistant (totals only, no personal information), presentation video; ongoing technical support for the school.
 
-**AI learning assistant (prototype)**: AI assistant, quizzes and scenarios to train driving instructors, designed from my experience as an instructor and tutor; built without real student data (Law 25).
+**AI learning assistant (prototype)** | [demo](https://apprentissage-plus-demo.vercel.app) | *React, Next.js, TypeScript, OpenAI, Vercel*: AI assistant, quizzes and scenarios to train driving instructors, designed from my experience as an instructor and tutor; built without real student data (Law 25).
 
 ## Work experience
 

@@ -14,6 +14,7 @@ export const links = {
   sahama: 'https://sahama-services.com',
   sahamaCode: 'https://github.com/IBNOUDIA/geosahama',
   emaa: 'https://emaaschool.com',
+  prototype: 'https://apprentissage-plus-demo.vercel.app',
   emaaTikTok: 'https://www.tiktok.com/player/v1/7587512805973134604?music_info=1&description=1',
   formspree: 'https://formspree.io/f/mzdoqvlw',
 };
@@ -120,6 +121,8 @@ export const content = {
           'Mises en situation : scénarios de conduite et de pédagogie à analyser',
           "Conçu sans données réelles d'élèves, dans le respect de la Loi 25",
         ],
+        stack: ['React', 'Next.js', 'TypeScript', 'OpenAI', 'Vercel'],
+        demo: 'Voir la démo',
         goalsTitle: 'Objectifs visés :',
         goals:
           "Réduire le temps de révision des apprentis et les explications répétées des tuteurs, uniformiser la formation d'un groupe à l'autre et la rendre accessible en tout temps sur mobile. L'approche se transpose à d'autres formations réglementées, comme la sécurité ou les premiers soins.",
@@ -390,6 +393,8 @@ export const content = {
           'Scenarios: driving and teaching situations to analyze',
           "Built without any real student data, in line with Quebec's Law 25",
         ],
+        stack: ['React', 'Next.js', 'TypeScript', 'OpenAI', 'Vercel'],
+        demo: 'See the demo',
         goalsTitle: 'Goals:',
         goals:
           'Cut trainees\' review time and tutors\' repeated explanations, keep training consistent from one group to the next and make it available anytime on mobile. The approach carries over to other regulated training, such as safety or first aid.',
